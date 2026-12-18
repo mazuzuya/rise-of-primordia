@@ -1,0 +1,43 @@
+name: selkedarat
+description: "Dari Sel ke Darat — berevolusi sebelum komet jatuh."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Save game (progress, DNA, parts) between sessions.
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Every sprite sheet, atlas, backdrop and ground strip (keys in assets.json).
+    - assets/images/
+    # assets.json = key -> image path, sheets.json = frame/cell rects,
+    # tweaks.json = tuning values (speed, damage, boss HP, DNA drop, shake).
+    - assets/json/
+
+  fonts:
+    # Display face: chunky, matches the bold-outlined painted art.
+    - family: LilitaOne
+      fonts:
+        - asset: assets/fonts/LilitaOne-Regular.ttf
+    # Small print.
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-Black.ttf
+          weight: 900

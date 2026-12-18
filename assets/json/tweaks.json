@@ -1,0 +1,65 @@
+{
+  "playerSpeed": {
+    "type": "number",
+    "value": 1,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.05,
+    "name": "Kecepatan makhluk",
+    "description": "How fast the player's creature moves through each area.",
+    "group": "def:player",
+    "index": 1
+  },
+  "enemyDamage": {
+    "type": "number",
+    "value": 1,
+    "min": 0.3,
+    "max": 2,
+    "step": 0.05,
+    "name": "Damage musuh",
+    "description": "Multiplies damage from every enemy and boss. Lower is easier.",
+    "group": "def:enemy",
+    "index": 1
+  },
+  "bossHp": {
+    "type": "number",
+    "value": 1,
+    "min": 0.3,
+    "max": 2,
+    "step": 0.05,
+    "name": "HP boss",
+    "description": "Multiplies every boss's health; shorter or longer boss fights.",
+    "group": "def:boss",
+    "index": 1
+  },
+  "dnaDrop": {
+    "type": "number",
+    "value": 1,
+    "min": 0.5,
+    "max": 3,
+    "step": 0.25,
+    "name": "DNA per musuh",
+    "description": "How much DNA each defeated enemy drops, so body parts unlock faster or slower.",
+    "group": "def:dna",
+    "index": 1
+  },
+  "shakeAmount": {
+    "type": "number",
+    "value": 1,
+    "min": 0,
+    "max": 2,
+    "step": 0.1,
+    "name": "Guncangan layar",
+    "description": "Strength of screen shake on hits, roars and ultimates.",
+    "group": "def:effects",
+    "index": 1
+  },
+  "muted": {
+    "type": "boolean",
+    "value": false,
+    "name": "Bisukan suara",
+    "description": "Silences every sound effect and the ambience.",
+    "group": "sound",
+    "index": 1
+  }
+}

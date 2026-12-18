@@ -1,0 +1,3753 @@
+{
+  "KORA_E5": {
+    "src": "assets/images/kora_e5-transparent.webp",
+    "kind": "image",
+    "label": "Kora Era Langit",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Kora in her Era Langit form — a mighty green coral dragon standing on strong hind legs, cream armored chest plates with a glowing green crystal gem, big translucent teal crystal-feather wings, coral-pink spikes and branching corals on shoulders and back, a crown of glowing lime-green coral antlers, long green tail. Exactly like the Era Langit dragon in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, greens with teal wings and coral pink accents, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: wings sweep slowly up (1-5) and down (6-10), body rises and falls gently, coral crown glows, blink on frame 7",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "flying forward: body leaned forward horizontal, wings fully up (1-2), powerful downstroke (3-6), recover upstroke (7-10), loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "takeoff: crouches with wings raised (1-2), huge wing downbeat launching upward (3-5), rising with wings swept back (6-8), spreads wings at apex (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "gliding descent: wings spread wide and still, body tilted slightly down, gentle sway across 10 frames, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: wings fold back (1-2), rockets forward streamlined (3-6), flares wings to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: claw swipe forward (1-3), wing buffet forward (4-6), big lunging bite (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: wraps wings forward like a shield glowing green (1-4), flings them open releasing a pulse (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up wings raised high, chest gem blazing (1-4), mighty roar with wings fully spread and corals glowing (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: jerks back, wings flinch inward, eyes squeezed (1-3), shakes off (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lunges head down mouth wide (1-3), chomps (4-6), raises head chewing proudly (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796373425225_1hn1bgp.png"
+        },
+        "assetId": "6b127c8ebd2a004eed5c5b13"
+      }
+    }
+  },
+  "KORA_E1": {
+    "src": "assets/images/kora_e1-transparent.webp",
+    "kind": "image",
+    "label": "Kora Era Sel",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Kora in her Era Sel form — a peanut-shaped glowing green single cell with a translucent pale-teal membrane rim, fine hair-like cilia all around its edge, a darker green inner body with a bright yellow-green nucleus and small organelle dots, plus a small friendly yellow eye with a dark pupil near its front (right) end so it reads as a creature. Exactly like the Era Sel cell in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, saturated greens and teal, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures, glow halos that fade into the background.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "floating idle: membrane gently swells (1-3), holds (4-5), relaxes (6-8) with an eye blink on frame 7, back to start (9-10); cilia ripple continuously",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming: cilia beat backward in a wave from front to back (1-5), body stretches slightly forward then rounds again (6-10), loops seamlessly",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: body squashes flat (1-2), shoots upward stretched tall and tilted nose-up (3-5), rising with cilia swept down (6-8), rounds back to normal (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking drift: body tilted slightly nose-down, cilia spread wide and slowly fluttering, gentle sway left-right across the 10 frames, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: body compresses backward (1-2), stretches into a long streamlined teardrop shooting forward (3-6), wobbles back to round (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit engulf combo: membrane lunges forward in a pseudopod jab (1-3), second jab (4-6), big wide engulfing lunge with membrane open like a mouth (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: cell hardens, membrane thickens into a green coral-like shell plating (1-4), pulses outward with a bright green flash (5-7), relaxes (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: cell swells big and glowing (1-4), bursts out a ring of tiny coral spikes from its membrane while glowing brightest (5-8), shrinks back to normal (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: body squashes and recoils to the left with eye squeezed shut (1-3), wobbles like jelly (4-7), recovers to normal (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: membrane opens wide at the front (1-3), engulfs forward and closes (4-6), happy squishy wobble while digesting, nucleus glows (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796373927200_i1aka9l.png"
+        },
+        "assetId": "6b127dc3ece40ac7aa271df1"
+      }
+    }
+  },
+  "KORA_E2": {
+    "src": "assets/images/kora_e2-transparent.webp",
+    "kind": "image",
+    "label": "Kora Era Laut",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Kora in her Era Laut form — a chunky green armored prehistoric fish with large polygonal green scale plates, pale belly, beige-tan angular fins and tail, a big friendly yellow eye, a heavy jaw, and pink-coral branches plus pink and orange spiral seashells growing on her back. Exactly like the Era Laut fish in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, saturated greens with coral pink accents, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: body bobs up slightly (1-3), holds (4-5), bobs down (6-8) with an eye blink on frame 7, back to start (9-10); fins gently ripple",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming cycle: tail sweeps up while body curves (1-3), passes center (4-5), tail sweeps down (6-8), returns to center (9-10), pectoral fins paddle, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: body curls tail down (1-2), thrusts upward nose-up with tail kick (3-5), rising with fins swept back (6-8), levels out (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking glide: body tilted slightly nose-down, fins spread wide and slowly fluttering, gentle sway over 10 frames, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: body coils back (1-2), streamlines with fins flat and shoots forward with a strong tail kick (3-6), recovers to swimming posture (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: quick bite forward jaw open (1-3), headbutt with armored head (4-6), big chomp lunging forward with mouth wide (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: tucks fins, shell plates on back rise and glow green (1-4), releases a pulse of energy forward (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: arches back with corals and shells glowing brightly (1-4), flares all fins wide and opens mouth in a mighty roar (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: body jerks back to the left with eye squeezed shut (1-3), wobbles stunned (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: opens jaw very wide (1-3), snaps it shut gulping forward (4-6), chews happily with puffed cheeks (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796373936932_0fxq2qm.png"
+        },
+        "assetId": "6b127dd0ece40ac7aa271e6c"
+      }
+    }
+  },
+  "KORA_E3": {
+    "src": "assets/images/kora_e3-transparent.webp",
+    "kind": "image",
+    "label": "Kora Era Pesisir",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Kora in her Era Pesisir form — a sturdy green prehistoric turtle with a big tan-brown spiral-shell carapace topped by bone-white spikes, a green head with coral-pink spikes and a yellow eye, four stocky green legs with coral-pink scale spots and cream claws, short spiky tail. Exactly like the Era Pesisir turtle in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, greens with tan shell and coral pink accents, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, water, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow breath, shell rises (1-3), holds (4-5), lowers (6-8) with eye blink on frame 7, back to start (9-10), head bobs slightly",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "four-legged walk cycle: front-right and back-left legs step forward (1-5) then front-left and back-right step forward (6-10), body rocks gently, loops seamlessly",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches low tucking legs (1-2), springs upward legs extended down (3-5), rising with legs tucked (6-8), apex with legs reaching (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: body tilted slightly forward, legs splayed out bracing for landing, slight wobble across 10 frames, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: pulls head and legs halfway into shell (1-2), charges forward low with shell leading (3-6), pops head back out and stops (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: snapping bite forward (1-3), shell bash sideways (4-6), big lunging chomp (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: plants all feet, shell spikes glow green (1-4), shell pulses outward with green energy (5-7), relaxes (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up on hind legs with shell glowing brightly (1-4), slams front feet down roaring with spikes flared (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: head jerks back, slides back slightly with eyes squeezed (1-3), shakes head dizzy (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lowers head and opens beak-like jaw wide (1-3), chomps down (4-6), lifts head chewing happily (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796374188029_zulprh4.png"
+        },
+        "assetId": "6b127ec5957ebb9d8dd3cb7a"
+      }
+    }
+  },
+  "KORA_E4": {
+    "src": "assets/images/kora_e4-transparent.webp",
+    "kind": "image",
+    "label": "Kora Era Darat",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Kora in her Era Darat form — a big green ankylosaur-like dinosaur with a hexagon-plated green back covered in coral-pink and bone-white spikes, cream stone armor plates on its legs, a green armored head with a yellow eye, and a long tail ending in a pink coral club. Exactly like the Era Darat dinosaur in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, greens with coral pink spikes, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow heavy breath, back rises (1-3), holds (4-5), lowers (6-8) with eye blink on frame 7, coral tail club sways slowly (9-10)",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "heavy four-legged walk cycle: front-right and back-left legs step forward (1-5), then front-left and back-right step (6-10), tail club swings with each step, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches low (1-2), pushes off upward with legs extended (3-5), rising with legs tucked (6-8), apex reaching (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: body level, legs splayed bracing for landing, tail out for balance, slight wobble across 10 frames, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: lowers head and shoulders (1-2), charges forward head-first with a burst of speed (3-6), digs heels to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: headbutt forward (1-3), spin sweeping the coral tail club around (4-6), big crushing bite lunge (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: braces legs, all back spikes glow green (1-4), shakes body launching a pulse outward (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up on hind legs glowing (1-4), slams down roaring with spikes flaring bright (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: recoils back with head raised and eyes squeezed (1-3), staggers (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lowers head opening jaw wide (1-3), chomps (4-6), raises head chewing happily (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796374197587_f4384c5.png"
+        },
+        "assetId": "6b127ed431088f13f1f5fe30"
+      }
+    }
+  },
+  "LUMI_E2": {
+    "src": "assets/images/lumi_e2-transparent.webp",
+    "kind": "image",
+    "label": "Lumi Era Laut",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Lumi in her Era Laut form — a sleek blue anglerfish with a faceted deep-blue body, translucent pale-blue fins with fine rays, a big round glowing eye, an underbite mouth with small teeth and two thin chin barbels, and a curved lure stalk from her forehead ending in a bright glowing cyan bulb. Exactly like the Era Laut fish in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, deep blues with cyan bioluminescence, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: body bobs up (1-3), holds (4-5), bobs down (6-8) with eye blink on frame 7, back (9-10); lure bulb sways and pulses",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming cycle: tail sweeps up (1-3), center (4-5), tail sweeps down (6-8), center (9-10), fins paddle, lure trails, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: tail curls down (1-2), thrusts upward nose-up (3-5), rising with fins swept back (6-8), levels out (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking glide: tilted slightly nose-down, fins spread fluttering slowly, lure bobbing, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: coils back (1-2), streamlines with fins flat shooting forward (3-6), recovers (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: quick bite (1-3), lure whip forward (4-6), big lunging chomp mouth wide (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: lure bulb charges brighter (1-4), flashes intense cyan-white light forward (5-7), dims (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: arches back with whole body glowing cyan (1-4), radiant burst pose with fins flared and lure blazing (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: jerks back with eye squeezed (1-3), wobbles stunned (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: opens huge jaw wide (1-3), snaps shut gulping (4-6), chews happily (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796374478194_t08xod9.png"
+        },
+        "assetId": "6b127fea77be4317c95d3218"
+      }
+    }
+  },
+  "LUMI_E1": {
+    "src": "assets/images/lumi_e1-transparent.webp",
+    "kind": "image",
+    "label": "Lumi Era Sel",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Lumi in her Era Sel form — a bean-shaped glowing electric-blue single cell with a fuzzy rim of fine cilia, a big round friendly dark eye with a white highlight at the front (right), two thin antennae on top ending in bright cyan glowing bulbs, and small glowing cyan dots inside its body. Exactly like the Era Sel cell in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, saturated blues and cyan bioluminescence, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures, soft glow halos fading into the background.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "floating idle: body gently swells (1-3), holds (4-5), relaxes (6-8) with an eye blink on frame 7, back to start (9-10); antennae sway and their bulbs pulse",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming: cilia beat backward in a wave (1-5), body stretches forward then rounds (6-10), antennae trail back, loops seamlessly",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: body squashes flat (1-2), shoots upward stretched tall and nose-up (3-5), rising with cilia swept down (6-8), rounds back (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking drift: body tilted slightly nose-down, cilia spread wide slowly fluttering, antennae drifting up, gentle sway, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: compresses backward (1-2), stretches into a streamlined teardrop shooting forward (3-6), wobbles back to round (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: antennae whip forward (1-3), body bump forward (4-6), big engulfing lunge with membrane open like a mouth (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: antennae bulbs glow brighter and brighter (1-4), flash bright white-cyan light forward (5-7), dims back (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: body swells and glows brighter (1-4), whole body flashes radiant cyan-white with antennae raised (5-8), returns to normal (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: squashes and recoils left with eye squeezed shut (1-3), wobbles like jelly (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: membrane opens wide at the front (1-3), engulfs forward and closes (4-6), happy wobble while inner dots glow (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796374467609_1axqnmh.png"
+        },
+        "assetId": "6b127fdf957ebb9d8dd3d34e"
+      }
+    }
+  },
+  "LUMI_E3": {
+    "src": "assets/images/lumi_e3-transparent.webp",
+    "kind": "image",
+    "label": "Lumi Era Pesisir",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Lumi in her Era Pesisir form — a glowing mint-turquoise axolotl with three feathery glowing gill fronds on each side of her head, a wide smiling face with small dark eyes, four small legs with splayed fingers, a long paddle-shaped translucent tail fin, and tiny glowing cyan speckles. Exactly like the Era Pesisir axolotl in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, mint and turquoise with cyan bioluminescence, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line on four legs, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, water, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow breath (1-5) and back (6-10), gill fronds wave gently, blink on frame 7, tail sways",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "four-legged scurry walk: front-right and back-left step (1-5), front-left and back-right step (6-10), body and tail wiggle side to side, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches (1-2), springs up with legs extended (3-5), rising with tail curled (6-8), apex legs reaching (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: legs splayed out, tail out for balance, gills fluttering, slight wobble, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: tucks legs (1-2), darts forward streamlined with tail whipping (3-6), skids to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: quick bite (1-3), tail swipe (4-6), big pouncing chomp (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: gill fronds light up bright cyan (1-4), flash of light bursts forward from her mouth (5-7), dims (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up on hind legs glowing (1-4), radiant burst with gills flared wide and body blazing cyan (5-8), lands (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: recoils back with eyes squeezed (1-3), shakes dizzy (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: opens wide mouth (1-3), gulps (4-6), chews with a big happy smile (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796374743608_rjd5osh.png"
+        },
+        "assetId": "6b1280f3957ebb9d8dd3db73"
+      }
+    }
+  },
+  "LUMI_E4": {
+    "src": "assets/images/lumi_e4-transparent.webp",
+    "kind": "image",
+    "label": "Lumi Era Darat",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Lumi in her Era Darat form — an agile faceted royal-blue lizard with glowing cyan spots along her back and a row of glowing cyan dorsal nubs, a sharp angular head with swept-back horn crests and a bright cyan eye, slender legs with clawed feet, and a long curling tail. Exactly like the Era Darat lizard in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, royal blues with cyan bioluminescence, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line on four legs, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow breath (1-5) and back (6-10), spots pulse softly, blink on frame 7, tail tip curls",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "quick four-legged run cycle: front-right and back-left stride (1-5), front-left and back-right stride (6-10), body low, tail swaying, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches (1-2), leaps upward legs extended (3-5), rising tucked (6-8), apex reaching (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: legs splayed, tail out for balance, slight wobble, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: crouches back (1-2), streaks forward low and stretched (3-6), skids to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: claw swipe (1-3), tail lash (4-6), pouncing bite (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: spots glow brighter and brighter (1-4), flash of cyan light bursts forward (5-7), dims (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up on hind legs glowing (1-4), radiant burst with every spot blazing cyan-white (5-8), lands (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: recoils back with eyes squeezed (1-3), staggers (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lunges jaw wide (1-3), chomps (4-6), lifts head chewing (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375054356_qe4asba.png"
+        },
+        "assetId": "6b12822dc0e2b4006cd8dea2"
+      }
+    }
+  },
+  "LUMI_E5": {
+    "src": "assets/images/lumi_e5-transparent.webp",
+    "kind": "image",
+    "label": "Lumi Era Langit",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Lumi in her Era Langit form — an elegant pale-blue light dragon with large feathered wings in sky blue with golden leading edges, a slender body standing upright on hind legs, a graceful head with small golden antlers and a glowing four-point star crown above it, and long flowing ribbon-like tail fins. Exactly like the Era Langit dragon in the style image.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, pale and sky blues with gold accents, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, stars, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: wings sweep slowly up (1-5) and down (6-10), body rises and falls gently, ribbons ripple, blink on frame 7",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "flying forward: body leaned forward, wings fully up (1-2), downstroke (3-6), upstroke (7-10), ribbons trailing, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "takeoff: crouches wings raised (1-2), big downbeat launching up (3-5), rising wings swept back (6-8), spreads at apex (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "gliding descent: wings spread wide still, body tilted down, ribbons fluttering, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: folds wings (1-2), streaks forward like a comet (3-6), flares wings to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: claw swipe (1-3), wing slash (4-6), lunging bite (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: star crown glows brighter (1-4), flash of light bursts forward from crown (5-7), dims (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rises with wings raised high glowing (1-4), radiant supernova pose wings fully spread, whole body blazing white-blue (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: jerks back, wings flinch, eyes squeezed (1-3), shakes off (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: dips head mouth open (1-3), snaps (4-6), raises head swallowing gracefully (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375063506_tzrzggp.png"
+        },
+        "assetId": "6b128236bd2a004eed5c83ea"
+      }
+    }
+  },
+  "VIRA_E1": {
+    "src": "assets/images/vira_e1-transparent.webp",
+    "kind": "image",
+    "label": "Vira Era Sel",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Vira, a fierce little predator, in her Era Sel form — a round crimson-red single cell with a translucent orange membrane rim and short bristling cilia, a big fierce yellow eye with a slit pupil near the front (right), and a wide front mouth ringed with small sharp white triangular teeth; darker red organelle spots inside.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, crimson red and orange palette, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures, soft glow halos.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "floating idle: body swells (1-3), holds (4-5), relaxes (6-8) with eye blink on frame 7, back (9-10); teeth click, cilia ripple",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming: cilia beat backward in a wave (1-5), body stretches forward then rounds (6-10), loops seamlessly",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: squashes flat (1-2), shoots upward stretched nose-up (3-5), rising (6-8), rounds back (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking drift: tilted nose-down, cilia spread fluttering, gentle sway, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: compresses back (1-2), stretches into a teardrop lunging forward with teeth bared (3-6), wobbles back round (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-bite combo: quick bite (1-3), second bite (4-6), huge wide chomp lunge with mouth fully open (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: crouches back gathering red energy (1-4), pounces forward with jaws wide (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: swells huge, mouth opening impossibly wide showing rows of teeth (1-4), giant chomp snapping shut (5-8), shrinks back (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: squashes and recoils left, eye squeezed (1-3), wobbles (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: mouth opens wide (1-3), chomps forward (4-6), happy chewing wobble (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375319918_diqrhz5.png"
+        },
+        "assetId": "6b128336bd2a004eed5c8bf8"
+      }
+    }
+  },
+  "VIRA_E2": {
+    "src": "assets/images/vira_e2-transparent.webp",
+    "kind": "image",
+    "label": "Vira Era Laut",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Vira, a fierce predator, in her Era Laut form — a muscular crimson prehistoric sawtooth fish with dark red armored head plates, an orange belly, a huge underslung jaw lined with jagged white saw teeth, a fierce yellow eye, spiky dark-red dorsal fin and orange-tipped fins and tail.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, crimson and orange palette, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, bubbles, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: bobs up (1-3), holds (4-5), bobs down (6-8) with eye blink on frame 7, back (9-10); jaw opens slightly, fins ripple",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "swimming cycle: tail sweeps up (1-3), center (4-5), tail sweeps down (6-8), center (9-10), fins paddle, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "upward burst: tail curls (1-2), thrusts upward nose-up (3-5), rising fins swept back (6-8), levels out (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "sinking glide: tilted nose-down, fins spread slowly fluttering, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: coils back (1-2), torpedoes forward jaws open (3-6), recovers (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-bite combo: quick bite (1-3), tearing bite with head shake (4-6), huge lunging chomp (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: pulls back with red energy around teeth (1-4), pounces forward biting (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears back opening jaw impossibly wide (1-4), massive chomp snapping shut (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: jerks back eye squeezed (1-3), wobbles stunned (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: jaw open wide (1-3), snaps shut (4-6), chews with satisfied grin (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375330021_47250zq.png"
+        },
+        "assetId": "6b12833ec0e2b4006cd8e704"
+      }
+    }
+  },
+  "VIRA_E3": {
+    "src": "assets/images/vira_e3-transparent.webp",
+    "kind": "image",
+    "label": "Vira Era Pesisir",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Vira, a fierce predator, in her Era Pesisir form — a young crimson crocodile-like amphibian with a long toothy snout full of jagged white teeth, red scaly back with a row of dark-red bony ridges, orange belly, fierce yellow slit eye, four short sturdy legs with dark claws, and a thick tail with a small orange fin.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, crimson and orange palette, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line on four legs, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, water, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow breath (1-5) and back (6-10), jaw opens slightly showing teeth, blink on frame 7, tail swishes",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "four-legged walk cycle: front-right and back-left step (1-5), front-left and back-right step (6-10), body sways side to side, tail swings, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches low (1-2), springs upward legs extended (3-5), rising tucked (6-8), apex reaching (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: legs splayed bracing, tail out for balance, wobble, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: crouches back (1-2), lunges forward low with jaws open (3-6), skids to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-bite combo: snap bite (1-3), sideways head-shake tearing bite (4-6), huge lunging chomp (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: coils back with red energy around jaws (1-4), pounces forward biting (5-7), lands (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up opening jaw impossibly wide (1-4), giant chomp slamming down (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: head jerks back, eyes squeezed (1-3), shakes dizzy (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lowers head jaw wide (1-3), chomps (4-6), tosses head back gulping (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375575015_6myyo5w.png"
+        },
+        "assetId": "6b128436bd2a004eed5c93ed"
+      }
+    }
+  },
+  "VIRA_E4": {
+    "src": "assets/images/vira_e4-transparent.webp",
+    "kind": "image",
+    "label": "Vira Era Darat",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Vira, a fierce predator, in her Era Darat form — a crimson raptor-like dinosaur standing on two powerful legs, dark-red tiger stripes on its back, orange belly, a big head with strong jaws full of sharp white teeth, fierce yellow eye, small clawed arms, sickle toe claws, a row of short dark spikes down the neck and a long balancing tail.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, crimson and orange palette, modern mobile monster game look matching the style image.\nComposition: side view, facing right, standing on an invisible flat ground line on two legs, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "standing idle: slow breath (1-5) and back (6-10), head tilts, blink on frame 7, tail sways",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "two-legged run: right foot contact (1), down (2), passing (3), up (4-5), left foot contact (6), down (7), passing (8), up (9-10), body leaned forward, tail level, loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "jump: crouches (1-2), leaps upward legs extended (3-5), rising legs tucked (6-8), apex claws forward (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "falling: legs reaching down for landing, arms out, tail up, wobble, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: crouches back (1-2), sprints forward low and stretched (3-6), skids to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: claw slash (1-3), sickle kick (4-6), big lunging bite (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: crouches with red energy around jaws (1-4), pounces forward biting (5-7), lands (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears back roaring with jaw wide (1-4), giant forward chomp (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: recoils back eyes squeezed (1-3), staggers (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lunges head down jaw wide (1-3), chomps (4-6), tosses head back swallowing (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375585358_5xcd76d.png"
+        },
+        "assetId": "6b128443ece40ac7aa275282"
+      }
+    }
+  },
+  "VIRA_E5": {
+    "src": "assets/images/vira_e5-transparent.webp",
+    "kind": "image",
+    "label": "Vira Era Langit",
+    "recipe": {
+      "prompt": "Use case: player character animation sheet for a side-view 2D evolution action game.\nSubject: Vira, an apex predator, in her Era Langit form — a crimson winged predator dragon standing on powerful hind legs, large leathery bat-like wings in dark red with orange membranes, a huge jaw full of jagged white teeth, fierce yellow eyes, a crown of swept-back black horns, dark-red armored scales with tiger stripes, orange belly, and a long spiked tail.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky stylized shapes, cel shading with soft painted highlights, crimson, orange and black palette, modern mobile monster game look matching the style image.\nComposition: side view, facing right, whole body visible in every frame, same size and proportions in every frame.\nAvoid: background scenery, ground, text, extra creatures.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "idle",
+            "frames": 10,
+            "action": "hovering idle: wings sweep slowly up (1-5) and down (6-10), body rises and falls, jaw opens slightly, blink on frame 7",
+            "fps": 8
+          },
+          {
+            "name": "move",
+            "frames": 10,
+            "action": "flying forward: body leaned forward, wings fully up (1-2), powerful downstroke (3-6), upstroke (7-10), loops",
+            "fps": 12
+          },
+          {
+            "name": "jump",
+            "frames": 10,
+            "action": "takeoff: crouches wings raised (1-2), huge downbeat launching up (3-5), rising wings swept back (6-8), spreads at apex (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "fall",
+            "frames": 10,
+            "action": "gliding descent: wings spread wide, body tilted down, tail trailing, loops",
+            "fps": 10
+          },
+          {
+            "name": "dash",
+            "frames": 10,
+            "action": "dash: folds wings (1-2), dives forward jaws open (3-6), flares wings to stop (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "attack",
+            "frames": 10,
+            "action": "3-hit combo: claw rake (1-3), tail whip (4-6), huge lunging bite (7-9), settle (10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "skill",
+            "frames": 10,
+            "action": "skill cast: pulls back with red energy around jaws (1-4), pounces forward biting (5-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "ultimate",
+            "frames": 10,
+            "action": "ultimate: rears up wings wide, jaw opening enormous (1-4), giant world-swallowing chomp (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hurt",
+            "frames": 10,
+            "action": "hit reaction: jerks back wings flinch eyes squeezed (1-3), shakes off (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "eat",
+            "frames": 10,
+            "action": "eating: lunges head down jaw wide (1-3), chomps (4-6), tosses head back swallowing (7-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375836441_utl6rma.png"
+        },
+        "assetId": "6b12853eece40ac7aa275a8c"
+      }
+    }
+  },
+  "ENEMIES_A": {
+    "src": "assets/images/enemies_a-transparent.webp",
+    "kind": "image",
+    "label": "Musuh Laut dan Pesisir",
+    "recipe": {
+      "prompt": "Use case: enemy creature animation sheet for a side-view 2D evolution action game; enemies are angular and spiky with a glowing weak spot, smaller than the hero.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading with soft painted highlights, saturated colours, modern mobile monster game look matching the style image.\nComposition: side view, facing left, whole body visible in every frame, same size per creature in every frame.\nAvoid: background scenery, bubbles, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "sel_pemangsa_move",
+            "frames": 10,
+            "action": "darting swim: compresses (1-3), stretches forward (4-6), spikes ripple (7-10), loops",
+            "fps": 12,
+            "subject": "Sel Pemangsa: a spiky purple predator cell with angular magenta spikes, one angry red eye and a toothy mouth"
+          },
+          {
+            "name": "sel_pemangsa_attack",
+            "frames": 10,
+            "action": "wind-up pulling back (1-3), lunges forward mouth wide (4-6), latches and bites (7-8), recoils (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Sel Pemangsa: a spiky purple predator cell with angular magenta spikes, one angry red eye and a toothy mouth"
+          },
+          {
+            "name": "ubur_sengat_move",
+            "frames": 10,
+            "action": "pulsing float: bell contracts (1-3), pushes up (4-5), bell expands (6-8), tentacles trail (9-10), loops",
+            "fps": 10,
+            "subject": "Ubur Sengat: a pink-violet jellyfish with an angular bell, crackling yellow electric tentacles, glowing yellow core"
+          },
+          {
+            "name": "ubur_sengat_attack",
+            "frames": 10,
+            "action": "charges with sparks (1-4), tentacles whip forward crackling with electricity (5-7), settles (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Ubur Sengat: a pink-violet jellyfish with an angular bell, crackling yellow electric tentacles, glowing yellow core"
+          },
+          {
+            "name": "ikan_gergaji_move",
+            "frames": 10,
+            "action": "swimming cycle: tail up (1-3), center (4-5), tail down (6-8), center (9-10), loops",
+            "fps": 12,
+            "subject": "Ikan Gigi Gergaji: a small steel-blue angular fish with a jagged saw-tooth jaw and red fins"
+          },
+          {
+            "name": "ikan_gergaji_attack",
+            "frames": 10,
+            "action": "pulls back (1-3), rushes forward biting (4-7), shakes head (8-9), settles (10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Ikan Gigi Gergaji: a small steel-blue angular fish with a jagged saw-tooth jaw and red fins"
+          },
+          {
+            "name": "bulu_babi_move",
+            "frames": 10,
+            "action": "slow creep: spines wave in a ripple around the body (1-10), loops",
+            "fps": 8,
+            "subject": "Bulu Babi Duri: a round dark-purple sea urchin with long sharp black-violet spines and a glowing teal center"
+          },
+          {
+            "name": "bulu_babi_attack",
+            "frames": 10,
+            "action": "spines retract (1-3), all spines shoot outward extended and glowing (4-7), relax (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Bulu Babi Duri: a round dark-purple sea urchin with long sharp black-violet spines and a glowing teal center"
+          },
+          {
+            "name": "kepiting_besi_move",
+            "frames": 10,
+            "action": "sideways scuttle: legs alternate (1-5), (6-10), claws raised as a guard, loops",
+            "fps": 12,
+            "subject": "Kepiting Capit Besi: an armored rust-orange crab with huge iron-grey claws and stalk eyes"
+          },
+          {
+            "name": "kepiting_besi_attack",
+            "frames": 10,
+            "action": "raises big claw (1-3), slams claw forward snapping (4-6), second snap (7-8), recovers (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kepiting Capit Besi: an armored rust-orange crab with huge iron-grey claws and stalk eyes"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Sel Pemangsa: a spiky purple predator cell with angular magenta spikes, one angry red eye and a toothy mouth": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375851136_3b678zu.png",
+          "Ubur Sengat: a pink-violet jellyfish with an angular bell, crackling yellow electric tentacles, glowing yellow core": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375879209_h7nu68l.png",
+          "Ikan Gigi Gergaji: a small steel-blue angular fish with a jagged saw-tooth jaw and red fins": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375906675_7xzc3gr.png",
+          "Bulu Babi Duri: a round dark-purple sea urchin with long sharp black-violet spines and a glowing teal center": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796375970979_fy9v6on.png",
+          "Kepiting Capit Besi: an armored rust-orange crab with huge iron-grey claws and stalk eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376001691_ezhghbg.png"
+        },
+        "assetId": "6b1285e3e06c1971737cc911"
+      }
+    }
+  },
+  "BOSSES_A": {
+    "src": "assets/images/bosses_a-transparent.webp",
+    "kind": "image",
+    "label": "Boss Laut dan Rawa",
+    "recipe": {
+      "prompt": "Use case: boss creature animation sheet for a side-view 2D evolution action game; bosses are huge and menacing with a clearly glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading with soft painted highlights, saturated colours, modern mobile monster game look matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size per boss in every frame.\nAvoid: background scenery, ground, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "glob_idle",
+            "frames": 10,
+            "action": "jelly breathing: blob swells (1-3), sags and spreads (4-6), bulges up (7-8), settles (9-10), loops",
+            "fps": 8,
+            "subject": "Glob, Amuba Raksasa: a giant wobbly translucent lime-green amoeba with several floating dark nuclei, one huge angry eye and a glowing yellow nucleus core weak spot"
+          },
+          {
+            "name": "glob_attack_a",
+            "frames": 10,
+            "action": "pulls back (1-3), shoots a long pseudopod arm forward slamming (4-7), retracts (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Glob, Amuba Raksasa: a giant wobbly translucent lime-green amoeba with several floating dark nuclei, one huge angry eye and a glowing yellow nucleus core weak spot"
+          },
+          {
+            "name": "glob_attack_b",
+            "frames": 10,
+            "action": "body pinches in the middle (1-4), stretches as if about to split in two (5-8), snaps back with a shudder (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Glob, Amuba Raksasa: a giant wobbly translucent lime-green amoeba with several floating dark nuclei, one huge angry eye and a glowing yellow nucleus core weak spot"
+          },
+          {
+            "name": "karkinos_idle",
+            "frames": 10,
+            "action": "breathing idle: shell rises (1-5), lowers (6-10), claws click, eye stalks swivel, loops",
+            "fps": 8,
+            "subject": "Karkinos, Kepiting Kristal: a colossal crab with a dark blue-grey shell covered in jagged cyan crystals, two massive crystal claws, glowing cyan crystal core on its back as weak spot"
+          },
+          {
+            "name": "karkinos_attack_a",
+            "frames": 10,
+            "action": "raises both claws high (1-4), slams them down forward (5-7), crystals flash (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Karkinos, Kepiting Kristal: a colossal crab with a dark blue-grey shell covered in jagged cyan crystals, two massive crystal claws, glowing cyan crystal core on its back as weak spot"
+          },
+          {
+            "name": "karkinos_attack_b",
+            "frames": 10,
+            "action": "crouches and crystals charge glowing bright (1-5), fires a beam pose from back crystals forward (6-8), cools down (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Karkinos, Kepiting Kristal: a colossal crab with a dark blue-grey shell covered in jagged cyan crystals, two massive crystal claws, glowing cyan crystal core on its back as weak spot"
+          },
+          {
+            "name": "gulgara_idle",
+            "frames": 10,
+            "action": "breathing idle: throat bulges (1-5), deflates (6-10), mud drips, loops",
+            "fps": 8,
+            "subject": "Gulgara, Mulut Rawa: an enormous mud-brown swamp toad-crocodile with a gigantic gaping mouth, mossy back with reeds, tiny yellow eyes and a glowing pink throat weak spot"
+          },
+          {
+            "name": "gulgara_attack_a",
+            "frames": 10,
+            "action": "opens mouth (1-3), long sticky pink tongue lashes far forward (4-7), retracts (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Gulgara, Mulut Rawa: an enormous mud-brown swamp toad-crocodile with a gigantic gaping mouth, mossy back with reeds, tiny yellow eyes and a glowing pink throat weak spot"
+          },
+          {
+            "name": "gulgara_attack_b",
+            "frames": 10,
+            "action": "rears up on hind legs (1-4), belly-slams the ground sending mud splashing (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Gulgara, Mulut Rawa: an enormous mud-brown swamp toad-crocodile with a gigantic gaping mouth, mossy back with reeds, tiny yellow eyes and a glowing pink throat weak spot"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Glob, Amuba Raksasa: a giant wobbly translucent lime-green amoeba with several floating dark nuclei, one huge angry eye and a glowing yellow nucleus core weak spot": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376208562_klmzcfh.png",
+          "Karkinos, Kepiting Kristal: a colossal crab with a dark blue-grey shell covered in jagged cyan crystals, two massive crystal claws, glowing cyan crystal core on its back as weak spot": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376239815_04k647l.png",
+          "Gulgara, Mulut Rawa: an enormous mud-brown swamp toad-crocodile with a gigantic gaping mouth, mossy back with reeds, tiny yellow eyes and a glowing pink throat weak spot": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376273935_l41hocu.png"
+        },
+        "assetId": "6b1286f4489211468b938141"
+      }
+    }
+  },
+  "ENEMIES_B": {
+    "src": "assets/images/enemies_b-transparent.webp",
+    "kind": "image",
+    "label": "Musuh Darat dan Langit",
+    "recipe": {
+      "prompt": "Use case: enemy creature animation sheet for a side-view 2D evolution action game; enemies are angular and spiky with a glowing weak spot, smaller than the hero.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading with soft painted highlights, saturated colours, modern mobile monster game look matching the style image.\nComposition: side view, facing left, whole body visible in every frame, same size per creature in every frame.\nAvoid: background scenery, ground, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "katak_ludah_move",
+            "frames": 10,
+            "action": "hop: squats (1-3), springs up (4-6), lands (7-9), settles (10), loops",
+            "fps": 12,
+            "subject": "Katak Ludah: a squat toxic-green frog with yellow-black warning spots, bulging orange eyes and a bulging venom throat sac"
+          },
+          {
+            "name": "katak_ludah_attack",
+            "frames": 10,
+            "action": "throat sac inflates (1-4), spits a glob of green venom forward (5-7), recoils (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Katak Ludah: a squat toxic-green frog with yellow-black warning spots, bulging orange eyes and a bulging venom throat sac"
+          },
+          {
+            "name": "raptor_kecil_move",
+            "frames": 10,
+            "action": "two-legged run: contact, down, passing, up for each foot (1-10), loops",
+            "fps": 14,
+            "subject": "Raptor Kecil: a small lean olive-brown raptor dinosaur with dark stripes, sharp teeth and sickle claws"
+          },
+          {
+            "name": "raptor_kecil_attack",
+            "frames": 10,
+            "action": "crouches (1-3), leaps forward with claws out (4-6), slashing bite (7-8), lands (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Raptor Kecil: a small lean olive-brown raptor dinosaur with dark stripes, sharp teeth and sickle claws"
+          },
+          {
+            "name": "kelelawar_lava_move",
+            "frames": 10,
+            "action": "flapping flight: wings up (1-3), downstroke (4-6), upstroke (7-10), loops",
+            "fps": 12,
+            "subject": "Kelelawar Lava: a charcoal-black bat with glowing orange lava cracks on its wings and fiery eyes"
+          },
+          {
+            "name": "kelelawar_lava_attack",
+            "frames": 10,
+            "action": "folds wings (1-3), dives forward-down with fangs bared, wings blazing (4-7), pulls up (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kelelawar Lava: a charcoal-black bat with glowing orange lava cracks on its wings and fiery eyes"
+          },
+          {
+            "name": "pteroburung_move",
+            "frames": 10,
+            "action": "gliding flight: wings up (1-3), downstroke (4-6), glide (7-10), loops",
+            "fps": 12,
+            "subject": "Pteroburung Kecil: a small crested pterosaur with sandy-yellow body, teal wing membranes and a long sharp beak"
+          },
+          {
+            "name": "pteroburung_attack",
+            "frames": 10,
+            "action": "tucks wings (1-3), dives beak-first forward (4-7), snaps beak and pulls up (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Pteroburung Kecil: a small crested pterosaur with sandy-yellow body, teal wing membranes and a long sharp beak"
+          },
+          {
+            "name": "pengikut_apex_move",
+            "frames": 10,
+            "action": "prowling stalk on four limbs: stepping cycle (1-10), veins pulse, loops",
+            "fps": 10,
+            "subject": "Pengikut Apex: a hulking dark-violet chimera creature mixing fins, horns and claws, with glowing magenta veins and gold eyes"
+          },
+          {
+            "name": "pengikut_apex_attack",
+            "frames": 10,
+            "action": "rears up glowing magenta (1-4), slams claws forward with a burst (5-7), recovers (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Pengikut Apex: a hulking dark-violet chimera creature mixing fins, horns and claws, with glowing magenta veins and gold eyes"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Katak Ludah: a squat toxic-green frog with yellow-black warning spots, bulging orange eyes and a bulging venom throat sac": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376192972_70tobfp.png",
+          "Raptor Kecil: a small lean olive-brown raptor dinosaur with dark stripes, sharp teeth and sickle claws": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376224106_2hlfudu.png",
+          "Kelelawar Lava: a charcoal-black bat with glowing orange lava cracks on its wings and fiery eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376255194_8oeidsw.png",
+          "Pteroburung Kecil: a small crested pterosaur with sandy-yellow body, teal wing membranes and a long sharp beak": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376283256_0w9at5l.png",
+          "Pengikut Apex: a hulking dark-violet chimera creature mixing fins, horns and claws, with glowing magenta veins and gold eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376311357_pzfldah.png"
+        },
+        "assetId": "6b128737489211468b93836e"
+      }
+    }
+  },
+  "BOSSES_B": {
+    "src": "assets/images/bosses_b-transparent.webp",
+    "kind": "image",
+    "label": "Boss Kawah dan Langit",
+    "recipe": {
+      "prompt": "Use case: boss creature animation sheet for a side-view 2D evolution action game; bosses are huge and menacing with a clearly glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading with soft painted highlights, saturated colours, modern mobile monster game look matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size per boss in every frame.\nAvoid: background scenery, ground, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "ignivora_idle",
+            "frames": 10,
+            "action": "breathing idle: chest heaves and magma cracks pulse bright (1-5), dims (6-10), smoke puffs, loops",
+            "fps": 8,
+            "subject": "Ignivora, Kadal Inti Bumi: a massive lava lizard with charcoal-black rock armor plates cracked with glowing orange magma, a horned head, smoking nostrils and a glowing magma heart weak spot on its chest"
+          },
+          {
+            "name": "ignivora_attack_a",
+            "frames": 10,
+            "action": "rears head back inhaling (1-4), breathes a stream of fire forward (5-8), closes mouth (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Ignivora, Kadal Inti Bumi: a massive lava lizard with charcoal-black rock armor plates cracked with glowing orange magma, a horned head, smoking nostrils and a glowing magma heart weak spot on its chest"
+          },
+          {
+            "name": "ignivora_attack_b",
+            "frames": 10,
+            "action": "rises on hind legs (1-4), stomps down cracking the ground, lava erupting (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Ignivora, Kadal Inti Bumi: a massive lava lizard with charcoal-black rock armor plates cracked with glowing orange magma, a horned head, smoking nostrils and a glowing magma heart weak spot on its chest"
+          },
+          {
+            "name": "omega_idle",
+            "frames": 10,
+            "action": "hovering idle: wings beat slowly (1-5) and (6-10), veins pulse, jaw drips light, loops",
+            "fps": 8,
+            "subject": "Omega Apex: a colossal ancient apex predator dragon blending shark fins, crocodile jaws, armored horns and huge dark wings, deep violet and black scales with glowing gold-magenta veins and a blazing golden crown-gem weak spot on its forehead"
+          },
+          {
+            "name": "omega_attack_a",
+            "frames": 10,
+            "action": "pulls back (1-3), lunges forward with a devastating bite (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Omega Apex: a colossal ancient apex predator dragon blending shark fins, crocodile jaws, armored horns and huge dark wings, deep violet and black scales with glowing gold-magenta veins and a blazing golden crown-gem weak spot on its forehead"
+          },
+          {
+            "name": "omega_attack_b",
+            "frames": 10,
+            "action": "raises wings high gathering magenta energy (1-5), fires a beam from its open jaws (6-8), closes (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Omega Apex: a colossal ancient apex predator dragon blending shark fins, crocodile jaws, armored horns and huge dark wings, deep violet and black scales with glowing gold-magenta veins and a blazing golden crown-gem weak spot on its forehead"
+          },
+          {
+            "name": "omega_roar",
+            "frames": 10,
+            "action": "phase change: hunches (1-3), throws head up roaring with wings fully spread and veins blazing (4-8), lowers head glaring (9-10)",
+            "loop": false,
+            "fps": 10,
+            "subject": "Omega Apex: a colossal ancient apex predator dragon blending shark fins, crocodile jaws, armored horns and huge dark wings, deep violet and black scales with glowing gold-magenta veins and a blazing golden crown-gem weak spot on its forehead"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Ignivora, Kadal Inti Bumi: a massive lava lizard with charcoal-black rock armor plates cracked with glowing orange magma, a horned head, smoking nostrils and a glowing magma heart weak spot on its chest": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376544857_peexfhy.png",
+          "Omega Apex: a colossal ancient apex predator dragon blending shark fins, crocodile jaws, armored horns and huge dark wings, deep violet and black scales with glowing gold-magenta veins and a blazing golden crown-gem weak spot on its forehead": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1796376575940_7lnlmjl.png"
+        },
+        "assetId": "6b1288280d04173e864bb171"
+      }
+    }
+  },
+  "FX_SKILLS": {
+    "src": "assets/images/fx_skills-transparent.webp",
+    "kind": "image",
+    "label": "Efek Skill Karakter",
+    "recipe": {
+      "prompt": "Use case: skill effect animations for a side-view 2D evolution action game, played over creatures; each effect travels or bursts toward the right.\nStyle: hand-painted cartoon VFX with bold dark outlines on solid shapes, chunky stylized forms, cel-shaded, saturated colours, crisp edges (no soft fading glow), matching the style image.\nComposition: each effect centered in its cell, consistent scale across frames.\nAvoid: creatures, background, text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "vira_terkam",
+            "frames": 10,
+            "action": "Terkam pounce: three crimson claw-slash arcs appear (1-3), sweep forward bright red-orange (4-7), shatter into sparks and vanish (8-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "vira_gigitan",
+            "frames": 10,
+            "action": "Gigitan Robek: a giant spectral red jaw with white fangs opens (1-3), snaps shut (4-6), splashes of dark-red droplets fly out (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "vira_raungan",
+            "frames": 10,
+            "action": "Raungan Gentar roar: orange-red concentric shockwave rings expand from left center (1-5), widen and fade into jagged fragments (6-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "kora_gulung",
+            "frames": 10,
+            "action": "Gulung Cangkang: a spinning green spiral coral shell wheel with spikes rolls forward (1-8), bursts into coral chips (9-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "kora_duri",
+            "frames": 10,
+            "action": "Duri Balik: a ring of coral-pink and bone spikes bursts outward in every direction from center (1-5), spikes recede and crumble (6-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "kora_pantul",
+            "frames": 10,
+            "action": "Pantulan: a hexagonal translucent green coral shield forms (1-4), flashes bright with a ripple (5-7), cracks and breaks apart (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "lumi_kilat",
+            "frames": 10,
+            "action": "Kilat Silau: a four-point cyan-white starburst flash ignites (1-3), blazes larger with rays (4-6), shrinks into sparkles (7-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "lumi_umpan",
+            "frames": 10,
+            "action": "Umpan Cahaya: a glowing cyan lure orb on a thin light tether drops in (1-3), pulses bright and bobs (4-8), pops into sparkles (9-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "lumi_aura",
+            "frames": 10,
+            "action": "Aura Pulih: a ring of mint-green healing light with plus-shaped sparkles rises upward (1-6), spirals and fades into sparkles (7-10)",
+            "loop": false,
+            "fps": 10
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b1287ec489211468b938889"
+      }
+    }
+  },
+  "BG_LANGIT": {
+    "src": "assets/images/bg_langit.webp",
+    "kind": "image",
+    "label": "Latar Mahkota Langit",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Mahkota Langit\" (crown of the sky): high above a sea of clouds at dusk, purple and gold sky with stars appearing, floating rock islands with small trees, towering cloud pillars, and a large blood-red comet with a fiery tail streaking across the upper sky. Hand-painted cartoon style with outlines matching the style image, palette violet, dusk pink, white clouds, gold, comet red.\nUsage contract: loops horizontally; the lower 40% is soft cloud tops, low-contrast, so creatures and code-drawn cloud lanes read clearly; no characters, no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b1288d8bd2a004eed5cb63a"
+      }
+    }
+  },
+  "BG_KAWAH": {
+    "src": "assets/images/bg_kawah.webp",
+    "kind": "image",
+    "label": "Latar Kawah Gunung Api",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Kawah Gunung Api\" (volcano crater): a prehistoric volcanic crater, erupting volcano silhouettes in the distance, dark basalt cliffs with glowing orange lava falls, ash-filled red-orange sky with drifting embers, dead fern trees. Hand-painted cartoon style with outlines matching the style image, palette charcoal, deep red, lava orange, warm gold.\nUsage contract: loops horizontally; the lower 40% stays calm, low-contrast distant rock so creatures and code-drawn ground lanes read clearly; no characters, no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b1288d3957ebb9d8dd41ec4"
+      }
+    }
+  },
+  "BG_KRISTAL": {
+    "src": "assets/images/bg_kristal.webp",
+    "kind": "image",
+    "label": "Latar Gua Kristal",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Gua Kristal Laut\" (sea crystal cave): a deep teal underwater cave with glowing cyan crystal clusters on far rock walls and ceiling, purple branching coral silhouettes, light shafts from cracks above, bubbles. Hand-painted cartoon style with outlines exactly like the style image, palette deep teal, dark navy, glowing cyan, coral pink accents.\nUsage contract: loops horizontally; the lower 45% stays calm open water with only far, low-contrast cave floor shapes so creatures and code-drawn lanes read clearly; no characters, no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b1288c9ece40ac7aa277739"
+      }
+    }
+  },
+  "BG_DELTA": {
+    "src": "assets/images/bg_delta.webp",
+    "kind": "image",
+    "label": "Latar Delta Lumpur",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Delta Lumpur Hisap\" (sucking mud delta): a humid prehistoric swamp delta at the coast, pale yellow hazy sky, distant mangrove trees with arching roots, giant ferns and reeds, shallow brown-green water channels, mossy mounds, misty layers. Hand-painted cartoon style with outlines matching the style image, palette moss green, mud brown, pale yellow.\nUsage contract: loops horizontally; the lower 40% stays calm, low-contrast distant marsh so creatures and code-drawn ground lanes read clearly; no characters, no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b1288ce0d04173e864bb7b2"
+      }
+    }
+  },
+  "BG_SUP": {
+    "src": "assets/images/bg_sup.webp",
+    "kind": "image",
+    "label": "Latar Sup Purba",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Sup Purba\" (primordial soup): a warm shallow primeval sea pool seen from the side underwater, teal-green water with golden light shafts from the surface at the top, distant silhouettes of stromatolite mounds and small steaming vents on the far seabed, drifting tiny glowing plankton specks, soft depth layers. Hand-painted cartoon style with gentle outlines matching the style image, palette deep teal, turquoise and warm gold accents.\nUsage contract: loops horizontally; the lower 45% stays calm open water with only far, low-contrast seabed shapes so creatures and code-drawn lanes read clearly; no characters, no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b1288c50d04173e864bb745"
+      }
+    }
+  },
+  "FX_COMMON": {
+    "src": "assets/images/fx_common-transparent.webp",
+    "kind": "image",
+    "label": "Efek Ultimate dan Umum",
+    "recipe": {
+      "prompt": "Use case: ultimate and common gameplay effect animations for a side-view 2D evolution action game, played over creatures.\nStyle: hand-painted cartoon VFX with bold dark outlines on solid shapes, chunky stylized forms, cel-shaded, saturated colours, crisp edges (no soft fading glow), matching the style image.\nComposition: each effect centered in its cell, consistent scale across frames.\nAvoid: creatures, background, text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "effect_sheet",
+        "animations": [
+          {
+            "name": "vira_ult",
+            "frames": 10,
+            "action": "Rahang Purba: a gigantic crimson spectral jaw with rows of white fangs opens wide top and bottom (1-4), slams shut with a burst of red shards (5-7), shards scatter and vanish (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "kora_ult",
+            "frames": 10,
+            "action": "Benteng Terumbu: a dome of green coral and pink coral spikes grows up from the ground (1-5), stands glowing with hex plates (6-8), crumbles into coral pieces (9-10)",
+            "loop": false,
+            "fps": 10
+          },
+          {
+            "name": "lumi_ult",
+            "frames": 10,
+            "action": "Supernova Laut: a cyan-white core star ignites (1-3), explodes into a huge ring of light rays and sparkles (4-7), rays break into small stars (8-10)",
+            "loop": false,
+            "fps": 12
+          },
+          {
+            "name": "hit",
+            "frames": 10,
+            "action": "impact spark: white-yellow star burst with jagged rays appears (1-3), expands with small debris (4-6), shrinks to sparks (7-10)",
+            "loop": false,
+            "fps": 18
+          },
+          {
+            "name": "dna_burst",
+            "frames": 10,
+            "action": "eat burst: a pop of colorful DNA double-helix beads (red, green, blue) bursts outward from center (1-5), spirals and pops into sparkles (6-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "evolve",
+            "frames": 10,
+            "action": "evolution flash: a spinning golden DNA helix rises in a column of light (1-4), blooms into a huge radiant golden flower-burst (5-8), fades into golden motes (9-10)",
+            "loop": false,
+            "fps": 10
+          },
+          {
+            "name": "death_puff",
+            "frames": 10,
+            "action": "defeat poof: a chunky cartoon cloud puff with a few small stars bursts (1-4), billows (5-7), breaks into small puffs (8-10)",
+            "loop": false,
+            "fps": 14
+          },
+          {
+            "name": "dash_burst",
+            "frames": 10,
+            "action": "dash wind: chunky white-teal speed streaks and swirl rush from right to left behind the mover (1-4), stretch (5-7), dissipate into wisps (8-10)",
+            "loop": false,
+            "fps": 16
+          }
+        ],
+        "facing": "right",
+        "removeBackground": true,
+        "gif": true,
+        "assetId": "6b1288c0e06c1971737cdd99"
+      }
+    }
+  },
+  "ICONS_SKILLS": {
+    "src": "assets/images/icons_skills-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Skill dan Tombol",
+    "recipe": {
+      "prompt": "Use case: round action-button icons for a mobile evolution action game, drawn inside round buttons, shown about 40-70 px.\nSubject: one bold emblem per cell, no button frame: vira_terkam = three red claw slash marks; vira_gigitan = red fanged jaw with blood drops; vira_raungan = roaring red beast head with sound rings; vira_ult = giant crimson jaw with golden glow; kora_gulung = green spiral shell with spikes rolling; kora_duri = cluster of coral-pink spikes; kora_pantul = green hexagon shield; kora_ult = coral dome fortress gold-tinted; lumi_kilat = cyan four-point star flash; lumi_umpan = glowing anglerfish lure orb; lumi_aura = mint heart with plus sparkles; lumi_ult = blazing cyan supernova star gold-tinted; bite = cream-white open jaw with sharp teeth (big attack button emblem); dash = three teal chevron arrows pointing right.\nStyle: hand-painted cartoon game icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: centered emblem, consistent size, readable at small size.\nAvoid: circles/button backgrounds, text, letters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "vira_terkam",
+          "vira_gigitan",
+          "vira_raungan",
+          "vira_ult",
+          "kora_gulung",
+          "kora_duri",
+          "kora_pantul",
+          "kora_ult",
+          "lumi_kilat",
+          "lumi_umpan",
+          "lumi_aura",
+          "lumi_ult",
+          "bite",
+          "dash"
+        ],
+        "removeBackground": true,
+        "assetId": "6b128953ece40ac7aa277b58"
+      }
+    }
+  },
+  "GROUND_SUP": {
+    "src": "assets/images/ground_sup-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Sup Purba",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game, primordial sea floor: a band of warm teal-brown sandy seabed with small pebbles, stromatolite bumps and tufts of green algae along a mostly flat top edge, darker layered rock below. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge so it can repeat horizontally; flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b1289650d04173e864bbc61"
+      }
+    }
+  },
+  "ICONS_PARTS": {
+    "src": "assets/images/icons_parts-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Bagian Tubuh",
+    "recipe": {
+      "prompt": "Use case: body-part item icons for the evolution editor of a creature game, shown about 56-80 px on cards.\nSubject: one organic creature body part per cell: membran_elastis = stretchy translucent green cell membrane bubble; rahang_penghancur = massive armored crushing jaw with blunt molars, stone-grey; sirip_arus = strong blue fin with swirling current lines; ekor_cambuk = long whip tail with barbed tip; cangkang_spiral = tan spiral ammonite shell with spikes; mata_abyss = glowing deep-blue eye with cyan iris; paru_purba = pair of pink primitive lungs with veins; kaki_lebar = wide webbed green foot; kantung_racun = bulging purple-green venom sac dripping; cakar_panjat = curved black climbing claws; kelenjar_panas = glowing orange heat gland like a magma ember; tanduk_penyeruduk = big ridged ram horn; kaki_belakang = muscular reptile hind leg with claws; sayap_purba = leathery teal-feathered primal wing; organ_listrik = blue organ crackling with yellow lightning.\nStyle: hand-painted cartoon game item icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: one centered item per cell, consistent size, readable at small size.\nAvoid: backgrounds, frames, text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "membran_elastis",
+          "rahang_penghancur",
+          "sirip_arus",
+          "ekor_cambuk",
+          "cangkang_spiral",
+          "mata_abyss",
+          "paru_purba",
+          "kaki_lebar",
+          "kantung_racun",
+          "cakar_panjat",
+          "kelenjar_panas",
+          "tanduk_penyeruduk",
+          "kaki_belakang",
+          "sayap_purba",
+          "organ_listrik"
+        ],
+        "removeBackground": true,
+        "assetId": "6b12895b0d04173e864bbc16"
+      }
+    }
+  },
+  "PROPS": {
+    "src": "assets/images/props-transparent.webp",
+    "kind": "image",
+    "label": "Objek Dunia dan Ikon HUD",
+    "recipe": {
+      "prompt": "Use case: world objects and HUD icons for a side-view 2D evolution action game.\nSubject: gate_membrane = a tall wobbly pink-purple organic membrane wall with veins blocking a passage; gate_crystal = a tall cracked wall of glowing cyan sea crystals on dark rock; gate_mud = a wide bubbling pool of dark brown sucking mud; gate_lava = a wide flowing stream of bright orange lava with dark crust; gate_cloud = a wide gap of swirling storm clouds with lightning; nest = Sarang Evolusi, a glowing coral nest with a golden DNA helix floating above it; amber = a golden amber fossil gem with a tiny insect inside; egg = a speckled prehistoric egg; food_plant = a bunch of glowing edible kelp and algae; dna_red = red glowing DNA bead shaped like a triangle; dna_green = green glowing DNA bead shaped like a circle; dna_blue = blue glowing DNA bead shaped like a droplet; dna_gold = gold glowing DNA bead shaped like a star; heart = red heart health icon; biomass = green meaty biomass chunk; comet = small blood-red comet with flaming tail icon.\nStyle: hand-painted cartoon game art, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: one centered object per cell, consistent outline weight.\nAvoid: backgrounds, characters, text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "gate_membrane",
+          "gate_crystal",
+          "gate_mud",
+          "gate_lava",
+          "gate_cloud",
+          "nest",
+          "amber",
+          "egg",
+          "food_plant",
+          "dna_red",
+          "dna_green",
+          "dna_blue",
+          "dna_gold",
+          "heart",
+          "biomass",
+          "comet"
+        ],
+        "removeBackground": true,
+        "assetId": "6b128962957ebb9d8dd42325"
+      }
+    }
+  },
+  "GROUND_LANGIT": {
+    "src": "assets/images/ground_langit-transparent.webp",
+    "kind": "image",
+    "label": "Awan Mahkota Langit",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game, solid cloud platform in the sky at dusk: a band of puffy white-lavender cloud tops with golden rim light along a mostly flat top edge, softer violet cloud mass below with a few floating stone chunks. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge so it can repeat horizontally; flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b128975ece40ac7aa277c61"
+      }
+    }
+  },
+  "GROUND_KAWAH": {
+    "src": "assets/images/ground_kawah-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Kawah",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game, volcanic crater floor: a band of charcoal-black basalt rock with thin glowing orange lava cracks and small ember rocks along a mostly flat top edge, darker rock below. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge so it can repeat horizontally; flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b128971957ebb9d8dd4237b"
+      }
+    }
+  },
+  "GROUND_DELTA": {
+    "src": "assets/images/ground_delta-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Delta Lumpur",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game, swamp delta bank: a band of mossy green-topped mud earth with small reeds, mangrove root nubs and puddle glints along a mostly flat top edge, layered brown mud below. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge so it can repeat horizontally; flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b12896dece40ac7aa277c31"
+      }
+    }
+  },
+  "GROUND_KRISTAL": {
+    "src": "assets/images/ground_kristal-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Gua Kristal",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game, underwater crystal cave floor: a band of dark slate-blue hexagonal rock tiles with small glowing cyan crystal shards and pink coral tufts along a mostly flat top edge, darker rock below. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge so it can repeat horizontally; flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b128969bd2a004eed5cba6b"
+      }
+    }
+  },
+  "BG_VENTILASI": {
+    "src": "assets/images/bg_ventilasi.webp",
+    "kind": "image",
+    "label": "Latar Ventilasi Hidrotermal",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Ventilasi Hidrotermal\": deep dark-blue sea floor with tall black-smoker vent chimneys puffing hot plumes, warm orange glow at their bases, red tube-worm clusters, mineral spires in the distance. Hand-painted cartoon style with outlines matching the style image, palette navy, teal, ember orange.\nUsage contract: loops horizontally; lower 45% calm, low-contrast distant seabed so creatures and code-drawn lanes read clearly; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cc4462c8f256e8f60ec"
+      }
+    }
+  },
+  "BG_PALUNG": {
+    "src": "assets/images/bg_palung.webp",
+    "kind": "image",
+    "label": "Latar Palung Gelap",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Palung Gelap\" (dark trench): an abyssal trench, very deep navy-black water, jagged dark cliff walls on both distances, faint cyan and violet bioluminescent specks and glowing anemones, a dim shaft of light far above. Hand-painted cartoon style with outlines matching the style image.\nUsage contract: loops horizontally; lower 45% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cc8121f2d7cec0cf976"
+      }
+    }
+  },
+  "BG_TERUMBU": {
+    "src": "assets/images/bg_terumbu.webp",
+    "kind": "image",
+    "label": "Latar Terumbu Pelangi",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Terumbu Pelangi\" (rainbow reef): bright shallow reef, light-blue water with sunny caustics, colorful pink, orange and purple coral gardens, sea fans, sandy patches. Hand-painted cartoon style with outlines matching the style image, cheerful bright palette.\nUsage contract: loops horizontally; lower 45% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222ccf4ca450f7a2343d6e"
+      }
+    }
+  },
+  "BG_KELP": {
+    "src": "assets/images/bg_kelp.webp",
+    "kind": "image",
+    "label": "Latar Hutan Kelp Raksasa",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Hutan Kelp Raksasa\": a towering forest of giant olive-green and golden kelp stalks swaying upward to a bright surface, light shafts between them, small fish silhouettes far away. Hand-painted cartoon style with outlines matching the style image, palette teal, kelp green, gold.\nUsage contract: loops horizontally; lower 45% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222ccc91dd881dd88b1d51"
+      }
+    }
+  },
+  "BG_ARUS": {
+    "src": "assets/images/bg_arus.webp",
+    "kind": "image",
+    "label": "Latar Arus Pusaran",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Arus Pusaran\" (whirlpool currents): open blue water with big swirling current streaks, spiraling sand clouds, a distant whirlpool funnel, scattered rocks with bent seaweed. Hand-painted cartoon style with outlines matching the style image, palette cobalt, aqua, sand.\nUsage contract: loops horizontally; lower 45% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cd6462c8f256e8f613b"
+      }
+    }
+  },
+  "BG_AMONIT": {
+    "src": "assets/images/bg_amonit.webp",
+    "kind": "image",
+    "label": "Latar Kuburan Amonit",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Kuburan Amonit\" (ammonite graveyard): huge fossil spiral ammonite shells half-buried in pale sand dunes underwater, old bones, blue-turquoise water with soft light. Hand-painted cartoon style with outlines matching the style image, palette turquoise, sand beige, bone white.\nUsage contract: loops horizontally; lower 45% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cd356f60a0f407a00f9"
+      }
+    }
+  },
+  "BG_PANTAI": {
+    "src": "assets/images/bg_pantai.webp",
+    "kind": "image",
+    "label": "Latar Pantai Pasang Surut",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Pantai Pasang Surut\" (tidal beach): prehistoric coast with sea horizon and gentle waves, wet sand with tide pools, dark basalt rocks with barnacles, pale yellow-blue sky with soft clouds. Hand-painted cartoon style with outlines matching the style image.\nUsage contract: loops horizontally; lower 40% calm, low-contrast distant beach; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cdb10503e4769049897"
+      }
+    }
+  },
+  "BG_BAKAU": {
+    "src": "assets/images/bg_bakau.webp",
+    "kind": "image",
+    "label": "Latar Hutan Bakau",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Hutan Bakau\" (mangrove forest): dense prehistoric mangrove trees with tangled arching roots over brackish green water, thick leafy canopy letting green-gold light through, hanging vines. Hand-painted cartoon style with outlines matching the style image, palette moss green, brown, teal water.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222cdf56f60a0f407a013d"
+      }
+    }
+  },
+  "BG_GUA": {
+    "src": "assets/images/bg_gua.webp",
+    "kind": "image",
+    "label": "Latar Gua Bawah Tanah",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Gua Bawah Tanah\" (underground cave): dark earthen cavern with stalactites, roots hanging from the ceiling, clusters of glowing blue and green mushrooms, dug tunnels in the distance. Hand-painted cartoon style with outlines matching the style image, palette dark brown, violet, glowing teal.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d3e10503e4769049ab4"
+      }
+    }
+  },
+  "BG_PAKIS": {
+    "src": "assets/images/bg_pakis.webp",
+    "kind": "image",
+    "label": "Latar Hutan Pakis Raksasa",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Hutan Pakis Raksasa\" (giant fern forest): towering tree ferns, horsetails and cycads, warm green filtered sunlight, giant dragonfly silhouettes far away. Hand-painted cartoon style with outlines matching the style image, palette fern green, warm yellow light.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures in foreground, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d35121f2d7cec0cfbf7"
+      }
+    }
+  },
+  "BG_SABANA": {
+    "src": "assets/images/bg_sabana.webp",
+    "kind": "image",
+    "label": "Latar Sabana Purba",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Sabana Purba\" (prehistoric savanna): wide flat orange-gold grassland, primitive flat-topped trees, distant mesas, herd silhouettes on the horizon, warm late-afternoon sky. Hand-painted cartoon style with outlines matching the style image, palette savanna orange, ochre, sky blue.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d39462c8f256e8f6372"
+      }
+    }
+  },
+  "BG_RAWA": {
+    "src": "assets/images/bg_rawa.webp",
+    "kind": "image",
+    "label": "Latar Rawa Beracun",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Rawa Beracun\" (poison swamp): murky toxic swamp, dead twisted trees, bubbling purple-green gas pockets, sickly yellow-green haze, fungus on logs. Hand-painted cartoon style with outlines matching the style image, palette toxic green, violet, mud brown.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d30121f2d7cec0cfbd8"
+      }
+    }
+  },
+  "BG_TEBING": {
+    "src": "assets/images/bg_tebing.webp",
+    "kind": "image",
+    "label": "Latar Tebing Kabut",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Tebing Kabut\" (misty cliffs): towering grey-green vertical cliffs with ledges, thick fog bands drifting between them, wind-bent pines, pale grey sky. Hand-painted cartoon style with outlines matching the style image, palette slate grey, mist white, muted green.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d4256f60a0f407a05dc"
+      }
+    }
+  },
+  "BG_BADAI": {
+    "src": "assets/images/bg_badai.webp",
+    "kind": "image",
+    "label": "Latar Puncak Badai",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Puncak Badai\" (storm peaks): jagged mountain peaks piercing dark indigo storm clouds, branching yellow-white lightning bolts, rain streaks, swirling wind currents. Hand-painted cartoon style with outlines matching the style image, palette indigo, slate, electric yellow.\nUsage contract: loops horizontally; lower 40% dark cloud tops, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d4b10503e4769049b05"
+      }
+    }
+  },
+  "BG_RETAKAN": {
+    "src": "assets/images/bg_retakan.webp",
+    "kind": "image",
+    "label": "Latar Retakan Waktu",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, secret area \"Retakan Waktu\" (time rift): a surreal fractured world mixing all eras — floating chunks of ocean, crystal caves, lava rock and clouds drifting in a magenta-violet cosmic void, a glowing crack of red comet light splitting the sky, stars. Hand-painted cartoon style with outlines matching the style image.\nUsage contract: loops horizontally; lower 40% calm, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d5056f60a0f407a0625"
+      }
+    }
+  },
+  "BG_KANOPI": {
+    "src": "assets/images/bg_kanopi.webp",
+    "kind": "image",
+    "label": "Latar Kanopi Awan",
+    "recipe": {
+      "prompt": "Side-view scrolling background for a 2D evolution action game, area \"Kanopi Awan\" (cloud canopy): bright daytime sky above a sea of white clouds, floating islands with giant ancient trees whose roots dangle below, soft sunbeams. Hand-painted cartoon style with outlines matching the style image, palette sky blue, cloud white, leaf green.\nUsage contract: loops horizontally; lower 40% soft cloud tops, low-contrast; no creatures, no UI, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "backdrop",
+        "size": "2304x1536",
+        "scrollLoop": "horizontal",
+        "removeBackground": false,
+        "assetId": "6b222d46462c8f256e8f63e8"
+      }
+    }
+  },
+  "GROUND_VENTILASI": {
+    "src": "assets/images/ground_ventilasi-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Ventilasi",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: dark volcanic seafloor band with small mineral vents glowing orange, red tube worms and black rock along a mostly flat top edge, layered dark rock below. Hand-painted cartoon style with bold outlines matching the style image. Spans the full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dbe462c8f256e8f668a"
+      }
+    }
+  },
+  "GROUND_PALUNG": {
+    "src": "assets/images/ground_palung-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Palung",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: abyssal trench floor band of dark navy rock with small glowing cyan and violet anemones and bioluminescent moss along a mostly flat top edge, dark layered rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dc2462c8f256e8f66a9"
+      }
+    }
+  },
+  "GROUND_KELP": {
+    "src": "assets/images/ground_kelp-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Hutan Kelp",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: kelp forest floor band of teal rocks with kelp holdfasts, short golden kelp sprouts and pebbles along a mostly flat top edge, layered rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dc591dd881dd88b229c"
+      }
+    }
+  },
+  "GROUND_TERUMBU": {
+    "src": "assets/images/ground_terumbu-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Terumbu Pelangi",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: bright reef floor band of pale sand and coral rock with small pink, orange and purple corals and shells along a mostly flat top edge, layered sandy rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dc8121f2d7cec0cff47"
+      }
+    }
+  },
+  "GROUND_AMONIT": {
+    "src": "assets/images/ground_amonit-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Kuburan Amonit",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: pale sandy seabed band with half-buried small spiral ammonite fossils and bone fragments along a mostly flat top edge, layered sediment below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dcc56f60a0f407a08d0"
+      }
+    }
+  },
+  "GROUND_ARUS": {
+    "src": "assets/images/ground_arus-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Arus Pusaran",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: current-swept seabed band of smooth blue-grey rocks with seaweed bent sideways and rippled sand along a mostly flat top edge, layered rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dcf4ca450f7a23442ed"
+      }
+    }
+  },
+  "GROUND_PANTAI": {
+    "src": "assets/images/ground_pantai-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Pantai",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: tidal beach band of wet golden sand with small shells, barnacled rocks and shallow tide-pool glints along a mostly flat top edge, layered sand below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dd3121f2d7cec0cff7f"
+      }
+    }
+  },
+  "GROUND_BAKAU": {
+    "src": "assets/images/ground_bakau-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Hutan Bakau",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: mangrove floor band of dark mud woven with arching root loops, small sprouts and puddles along a mostly flat top edge, layered brown mud below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222dd7121f2d7cec0cff93"
+      }
+    }
+  },
+  "GROUND_GUA": {
+    "src": "assets/images/ground_gua-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Gua Bawah Tanah",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: cave floor band of dark earth and rock with small glowing teal mushrooms, pebbles and roots along a mostly flat top edge, layered dark earth below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e28462c8f256e8f689f"
+      }
+    }
+  },
+  "GROUND_PAKIS": {
+    "src": "assets/images/ground_pakis-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Hutan Pakis",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: forest floor band of rich brown soil with small fern fronds, moss, fallen leaves and roots along a mostly flat top edge, layered earth below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e1f10503e4769049f69"
+      }
+    }
+  },
+  "GROUND_SABANA": {
+    "src": "assets/images/ground_sabana-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Sabana",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: savanna ground band of dry orange earth with golden grass tufts, small stones and cracked dirt along a mostly flat top edge, layered red-brown earth below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e2310503e4769049f82"
+      }
+    }
+  },
+  "GROUND_TEBING": {
+    "src": "assets/images/ground_tebing-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Tebing Kabut",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: cliff ledge band of grey-green stone with tufts of hardy grass, small pines and wisps of fog along a mostly flat top edge, layered slate rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e2c462c8f256e8f68b6"
+      }
+    }
+  },
+  "GROUND_KANOPI": {
+    "src": "assets/images/ground_kanopi-transparent.webp",
+    "kind": "image",
+    "label": "Awan Kanopi",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: floating island top band of grassy turf with small flowers and tree roots over a layer of bright white cloud along a mostly flat top edge, cloud mass below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e30462c8f256e8f68cd"
+      }
+    }
+  },
+  "GROUND_BADAI": {
+    "src": "assets/images/ground_badai-transparent.webp",
+    "kind": "image",
+    "label": "Awan Badai",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: storm cloud platform band of dark indigo-grey cloud tops with small crackles of yellow lightning and jagged rock peaks poking through along a mostly flat top edge, dark cloud mass below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e344ca450f7a2344525"
+      }
+    }
+  },
+  "GROUND_RAWA": {
+    "src": "assets/images/ground_rawa-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Rawa Beracun",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: toxic swamp bank band of dark purple-brown mud with sickly green moss, small toxic mushrooms and bubbling green puddles along a mostly flat top edge, layered mud below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e1b56f60a0f407a0a65"
+      }
+    }
+  },
+  "GROUND_RETAKAN": {
+    "src": "assets/images/ground_retakan-transparent.webp",
+    "kind": "image",
+    "label": "Tanah Retakan Waktu",
+    "recipe": {
+      "prompt": "Side-view ground strip for a 2D game: fractured time-rift ground band of floating mixed rock — patches of coral, crystal, lava crust and grass fused together with glowing magenta cracks along a mostly flat top edge, dark violet rock below. Hand-painted cartoon style with bold outlines matching the style image. Full width edge to edge, repeats horizontally, flat top surface. No creatures, no text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite",
+        "size": "2304x768",
+        "removeBackground": true,
+        "surfaceEdge": "top",
+        "assetId": "6b222e3910503e476904a014"
+      }
+    }
+  },
+  "ICONS_PARTS2": {
+    "src": "assets/images/icons_parts2-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Bagian Tubuh II",
+    "recipe": {
+      "prompt": "Use case: body-part item icons for the evolution editor of a creature game, shown about 56-80 px on cards.\nSubject: kulit_batu = slab of grey stony armored hide; sisik_logam = overlapping metallic silver-green scales; sirip_kelp = long golden-green kelp-like fin; sayap_serangga = pair of translucent veined dragonfly wings; rahang_penjepit = crocodile jaw with interlocking teeth; capit_penjepit = big orange crab pincer; antena_sensor = pair of segmented antennae with glowing tips; ekor_penyeimbang = long feathered balancing tail; insang = pink feathery gill fronds; kaki_depan = sturdy amphibian front leg with toes; kaki_lari = slender fast runner leg with claws; cakar_penggali = broad shovel digging claw with dirt; organ_gas = translucent floating gas bladder; bioluminesensi = glowing cyan light organ bulb; mahkota_puncak = golden horned crown with a red gem; mahkota_komet = dark crown of red comet shards with flames.\nStyle: hand-painted cartoon game item icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: one centered item per cell, consistent size, readable small.\nAvoid: backgrounds, frames, text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "kulit_batu",
+          "sisik_logam",
+          "sirip_kelp",
+          "sayap_serangga",
+          "rahang_penjepit",
+          "capit_penjepit",
+          "antena_sensor",
+          "ekor_penyeimbang",
+          "insang",
+          "kaki_depan",
+          "kaki_lari",
+          "cakar_penggali",
+          "organ_gas",
+          "bioluminesensi",
+          "mahkota_puncak",
+          "mahkota_komet"
+        ],
+        "removeBackground": true,
+        "assetId": "6b222e77121f2d7cec0d02f6"
+      }
+    }
+  },
+  "ICONS_SKILLS_A": {
+    "src": "assets/images/icons_skills_a-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Skill Karakter A",
+    "recipe": {
+      "prompt": "Use case: round action-button skill icons for a mobile evolution action game, emblem only, shown 40-70 px.\nSubject: zetra_sengat = blue eel fang crackling with lightning; zetra_rantai = chain of yellow lightning arcs linking dots; zetra_statis = blue electric sphere field; zetra_ult = huge storm cloud with many lightning bolts, gold-tinted; tox_semprot = red-purple venom spray from a fang; tox_spora = puffy green-purple spore cloud; tox_duri = cluster of poison-tipped thorns dripping green; tox_ult = swirling toxic fog skull, gold-tinted; gruma_seruduk = charging horned head with motion lines; gruma_hentak = cracked ground stomp with shockwave; gruma_kunyah = munching jaw with green leaf and plus sign; gruma_ult = stampede of shadow beasts, gold-tinted; skiv_kamuflase = half-faded chameleon eye; skiv_lidah = long pink sticky tongue grabbing; skiv_tusukan = dark shadow dagger stab; skiv_ult = many shadow clone silhouettes, gold-tinted.\nStyle: hand-painted cartoon game icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: centered emblem, consistent size, readable small.\nAvoid: circles or button backgrounds, text, letters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "zetra_sengat",
+          "zetra_rantai",
+          "zetra_statis",
+          "zetra_ult",
+          "tox_semprot",
+          "tox_spora",
+          "tox_duri",
+          "tox_ult",
+          "gruma_seruduk",
+          "gruma_hentak",
+          "gruma_kunyah",
+          "gruma_ult",
+          "skiv_kamuflase",
+          "skiv_lidah",
+          "skiv_tusukan",
+          "skiv_ult"
+        ],
+        "removeBackground": true,
+        "assetId": "6b222e7e121f2d7cec0d032c"
+      }
+    }
+  },
+  "ICONS_SKILLS_B": {
+    "src": "assets/images/icons_skills_b-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Skill Karakter B",
+    "recipe": {
+      "prompt": "Use case: round action-button skill icons for a mobile evolution action game, emblem only, shown 40-70 px.\nSubject: pyra_napas = fire breath stream from a small dragon mouth; pyra_magma = glowing magma footprints trail; pyra_uap = white-orange steam explosion burst; pyra_ult = erupting volcano raining lava rocks, gold-tinted; aeris_tukik = diving bird silhouette with speed lines; aeris_pusaran = small whirlwind spiral; aeris_bulu = three sharp flying blue feathers; aeris_ult = huge tornado, gold-tinted; myco_tunas = mushroom soldier sprout; myco_jaring = white mycelium web net; myco_serap = mushroom absorbing green energy; myco_ult = giant living tree with mushroom caps, gold-tinted; kraga_cengkeram = purple tentacle grabbing; kraga_tinta = black ink cloud splash; kraga_hisap = suction cup tentacle pulling; kraga_ult = giant tentacles hugging, gold-tinted.\nStyle: hand-painted cartoon game icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: centered emblem, consistent size, readable small.\nAvoid: circles or button backgrounds, text, letters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "pyra_napas",
+          "pyra_magma",
+          "pyra_uap",
+          "pyra_ult",
+          "aeris_tukik",
+          "aeris_pusaran",
+          "aeris_bulu",
+          "aeris_ult",
+          "myco_tunas",
+          "myco_jaring",
+          "myco_serap",
+          "myco_ult",
+          "kraga_cengkeram",
+          "kraga_tinta",
+          "kraga_hisap",
+          "kraga_ult"
+        ],
+        "removeBackground": true,
+        "assetId": "6b222e85121f2d7cec0d0350"
+      }
+    }
+  },
+  "ICONS_SKILLS_C": {
+    "src": "assets/images/icons_skills_c-transparent.webp",
+    "kind": "image",
+    "label": "Ikon Skill Karakter C",
+    "recipe": {
+      "prompt": "Use case: round action-button skill icons and mode icons for a mobile evolution action game, emblem only, shown 40-70 px.\nSubject: ferro_tembak = three metallic scales flying like darts; ferro_magnet = horseshoe magnet pulling scales; ferro_baja = layered steel scale shield; ferro_ult = rain of hundreds of metal scales, gold-tinted; prima_belah = one glowing cell splitting into two; prima_serap = cell absorbing colorful DNA strands; prima_mutasi = rainbow DNA helix mutating; prima_ult = radiant fusion creature silhouette of all eras, gold-tinted; nox_hampa = black void crack with purple edges; nox_serpihan = red comet shards; nox_lompat = dimensional portal ring; nox_ult = big red comet falling with fire tail, gold-tinted; telur_purba = glowing golden speckled primal egg; boss_rush = crossed bones with a crown and timer; ekspedisi = rolled map with compass; galeri = framed trophy picture.\nStyle: hand-painted cartoon game icons, bold dark outlines, chunky shapes, cel shading, saturated, matching the style image.\nComposition: centered emblem, consistent size, readable small.\nAvoid: circles or button backgrounds, text, letters.",
+      "refs": [
+        "https://cdn.playabl.ai/ai-reference-images/6b1278fe957ebb9d8dd3a789/af_1796373069079_14tflt9.png"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "atlas",
+        "parts": [
+          "ferro_tembak",
+          "ferro_magnet",
+          "ferro_baja",
+          "ferro_ult",
+          "prima_belah",
+          "prima_serap",
+          "prima_mutasi",
+          "prima_ult",
+          "nox_hampa",
+          "nox_serpihan",
+          "nox_lompat",
+          "nox_ult",
+          "telur_purba",
+          "boss_rush",
+          "ekspedisi",
+          "galeri"
+        ],
+        "removeBackground": true,
+        "assetId": "6b222e8c10503e476904a1ea"
+      }
+    }
+  },
+  "ENEMIES_D": {
+    "src": "assets/images/enemies_d-transparent.webp",
+    "kind": "image",
+    "label": "Musuh Pesisir II",
+    "recipe": {
+      "prompt": "Use case: enemy creature animation sheet for a side-view 2D evolution action game; enemies are angular and spiky with a glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible in every frame, same size per creature.\nAvoid: background, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "cumi_tinta_move",
+            "frames": 10,
+            "action": "jet-propulsion pulse: mantle squeezes (1-4), glides with tentacles trailing (5-10), loops",
+            "fps": 12,
+            "subject": "Cumi Tinta: a violet squid with big eyes and curling tentacles"
+          },
+          {
+            "name": "cumi_tinta_attack",
+            "frames": 10,
+            "action": "puffs up (1-3), blasts a black ink cloud forward (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Cumi Tinta: a violet squid with big eyes and curling tentacles"
+          },
+          {
+            "name": "lintah_rawa_move",
+            "frames": 10,
+            "action": "inchworm crawl: bunches up (1-5), stretches forward (6-10), loops",
+            "fps": 10,
+            "subject": "Lintah Rawa: a fat dark-green leech with a red sucker mouth ringed with teeth"
+          },
+          {
+            "name": "lintah_rawa_attack",
+            "frames": 10,
+            "action": "rears up (1-3), lunges and latches sucking, body pulsing red (4-8), lets go (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Lintah Rawa: a fat dark-green leech with a red sucker mouth ringed with teeth"
+          },
+          {
+            "name": "nyamuk_purba_move",
+            "frames": 10,
+            "action": "hovering flight with fast wing beats and bobbing (1-10), loops",
+            "fps": 16,
+            "subject": "Nyamuk Purba: a giant prehistoric mosquito with striped legs, buzzing wings and a long needle proboscis"
+          },
+          {
+            "name": "nyamuk_purba_attack",
+            "frames": 10,
+            "action": "pulls back (1-3), stabs proboscis forward (4-7), pulls out (8-10)",
+            "loop": false,
+            "fps": 16,
+            "subject": "Nyamuk Purba: a giant prehistoric mosquito with striped legs, buzzing wings and a long needle proboscis"
+          },
+          {
+            "name": "kadal_lumpur_move",
+            "frames": 10,
+            "action": "four-legged crawl wiggling side to side (1-10), loops",
+            "fps": 12,
+            "subject": "Kadal Lumpur: a brown mud-caked salamander lizard with dripping mud and beady eyes"
+          },
+          {
+            "name": "kadal_lumpur_attack",
+            "frames": 10,
+            "action": "dives down into mud (1-4), bursts up snapping jaws with mud splash (5-8), lands (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kadal Lumpur: a brown mud-caked salamander lizard with dripping mud and beady eyes"
+          },
+          {
+            "name": "kumbang_tanduk_move",
+            "frames": 10,
+            "action": "six-legged scuttle (1-10), loops",
+            "fps": 12,
+            "subject": "Kumbang Tanduk: a big glossy black-red rhinoceros beetle with a huge forward horn"
+          },
+          {
+            "name": "kumbang_tanduk_attack",
+            "frames": 10,
+            "action": "lowers horn scraping ground (1-3), charges forward horn first (4-8), skids (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kumbang Tanduk: a big glossy black-red rhinoceros beetle with a huge forward horn"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Cumi Tinta: a violet squid with big eyes and curling tentacles": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402325878_8mhjxl7.png",
+          "Lintah Rawa: a fat dark-green leech with a red sucker mouth ringed with teeth": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402351242_uyxq7ku.png",
+          "Nyamuk Purba: a giant prehistoric mosquito with striped legs, buzzing wings and a long needle proboscis": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402373395_zsh40zb.png",
+          "Kadal Lumpur: a brown mud-caked salamander lizard with dripping mud and beady eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402401826_6dajxdw.png",
+          "Kumbang Tanduk: a big glossy black-red rhinoceros beetle with a huge forward horn": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402423974_nd26j63.png"
+        },
+        "assetId": "6b222f5156f60a0f407a1175"
+      }
+    }
+  },
+  "ENEMIES_C": {
+    "src": "assets/images/enemies_c-transparent.webp",
+    "kind": "image",
+    "label": "Musuh Laut II",
+    "recipe": {
+      "prompt": "Use case: enemy creature animation sheet for a side-view 2D evolution action game; enemies are angular and spiky with a glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible in every frame, same size per creature.\nAvoid: background, bubbles, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "cacing_tabung_move",
+            "frames": 10,
+            "action": "sways crown left and right, extends and retracts slightly (1-10), loops",
+            "fps": 10,
+            "subject": "Cacing Tabung: a red-and-white striped tube worm rising from a stony tube with a feathery crown"
+          },
+          {
+            "name": "cacing_tabung_attack",
+            "frames": 10,
+            "action": "retracts into tube (1-3), bursts up spewing a jet of hot orange water forward (4-7), settles (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Cacing Tabung: a red-and-white striped tube worm rising from a stony tube with a feathery crown"
+          },
+          {
+            "name": "udang_kilat_move",
+            "frames": 10,
+            "action": "rapid swim, legs paddling and tail flicking (1-10), loops",
+            "fps": 14,
+            "subject": "Udang Kilat: a sleek electric-blue mantis shrimp with yellow-striped club claws and big eyes"
+          },
+          {
+            "name": "udang_kilat_attack",
+            "frames": 10,
+            "action": "coils claws (1-3), lightning-fast punch forward with flash (4-6), darts back (7-10)",
+            "loop": false,
+            "fps": 16,
+            "subject": "Udang Kilat: a sleek electric-blue mantis shrimp with yellow-striped club claws and big eyes"
+          },
+          {
+            "name": "ikan_pemancing_move",
+            "frames": 10,
+            "action": "swims slowly, lure bobbing and glowing (1-10), loops",
+            "fps": 10,
+            "subject": "Ikan Pemancing Kecil: a small dark-maroon anglerfish with jagged teeth and a glowing yellow lure"
+          },
+          {
+            "name": "ikan_pemancing_attack",
+            "frames": 10,
+            "action": "lure flashes bright (1-3), lunges forward jaws wide (4-7), snaps shut (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Ikan Pemancing Kecil: a small dark-maroon anglerfish with jagged teeth and a glowing yellow lure"
+          },
+          {
+            "name": "belut_karang_move",
+            "frames": 10,
+            "action": "slithering S-curve swim (1-10), loops",
+            "fps": 12,
+            "subject": "Belut Karang: a spotted green-yellow moray eel with an open toothy mouth"
+          },
+          {
+            "name": "belut_karang_attack",
+            "frames": 10,
+            "action": "pulls head back in an S (1-3), strikes forward biting (4-7), recoils (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Belut Karang: a spotted green-yellow moray eel with an open toothy mouth"
+          },
+          {
+            "name": "penyu_batu_move",
+            "frames": 10,
+            "action": "slow flipper swim strokes (1-10), loops",
+            "fps": 10,
+            "subject": "Penyu Cangkang Batu: a sea turtle with a rocky grey stone shell covered in barnacles"
+          },
+          {
+            "name": "penyu_batu_attack",
+            "frames": 10,
+            "action": "tucks into shell (1-3), rams forward spinning (4-7), pops out (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Penyu Cangkang Batu: a sea turtle with a rocky grey stone shell covered in barnacles"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Cacing Tabung: a red-and-white striped tube worm rising from a stony tube with a feathery crown": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402312739_gtznxd4.png",
+          "Udang Kilat: a sleek electric-blue mantis shrimp with yellow-striped club claws and big eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402338015_o38tbon.png",
+          "Ikan Pemancing Kecil: a small dark-maroon anglerfish with jagged teeth and a glowing yellow lure": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402363266_20hfdww.png",
+          "Belut Karang: a spotted green-yellow moray eel with an open toothy mouth": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402385444_id6wa1j.png",
+          "Penyu Cangkang Batu: a sea turtle with a rocky grey stone shell covered in barnacles": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402410711_5fq48ld.png"
+        },
+        "assetId": "6b222f43121f2d7cec0d079c"
+      }
+    }
+  },
+  "MINIBOSS_A": {
+    "src": "assets/images/miniboss_a-transparent.webp",
+    "kind": "image",
+    "label": "Mini Boss Laut",
+    "recipe": {
+      "prompt": "Use case: mini boss animation sheet for a side-view 2D evolution action game; mini bosses are large, menacing and have a clearly glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size per creature.\nAvoid: background, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "cacing_pendidih_idle",
+            "frames": 10,
+            "action": "sways slowly, segments pulse hot (1-10), loops",
+            "fps": 8,
+            "subject": "Cacing Pendidih: a giant armored red-orange worm with glowing magma segments rising from a smoking vent"
+          },
+          {
+            "name": "cacing_pendidih_attack",
+            "frames": 10,
+            "action": "rears back inflating (1-4), spews a blast of boiling steam and magma forward (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Cacing Pendidih: a giant armored red-orange worm with glowing magma segments rising from a smoking vent"
+          },
+          {
+            "name": "pemancing_abyss_idle",
+            "frames": 10,
+            "action": "hovers, lure swinging and pulsing (1-10), loops",
+            "fps": 8,
+            "subject": "Pemancing Abyss: a huge black-violet deep-sea anglerfish with needle teeth and a big glowing cyan lure"
+          },
+          {
+            "name": "pemancing_abyss_attack",
+            "frames": 10,
+            "action": "lure goes dark (1-3), gaping jaws lunge forward (4-7), snaps shut (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Pemancing Abyss: a huge black-violet deep-sea anglerfish with needle teeth and a big glowing cyan lure"
+          },
+          {
+            "name": "moray_kembar_idle",
+            "frames": 10,
+            "action": "both heads sway and weave around each other (1-10), loops",
+            "fps": 8,
+            "subject": "Moray Kembar: two twin giant spotted moray eels, one green one gold, coiled together"
+          },
+          {
+            "name": "moray_kembar_attack",
+            "frames": 10,
+            "action": "both pull back (1-3), strike forward one after another biting (4-8), recoil (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Moray Kembar: two twin giant spotted moray eels, one green one gold, coiled together"
+          },
+          {
+            "name": "amonit_tua_idle",
+            "frames": 10,
+            "action": "bobs, tentacles curling (1-10), loops",
+            "fps": 8,
+            "subject": "Amonit Tua: an ancient giant ammonite with a huge ridged spiral shell and tentacles with a glowing eye"
+          },
+          {
+            "name": "amonit_tua_attack",
+            "frames": 10,
+            "action": "withdraws into shell (1-3), rolls forward spinning like a wheel (4-8), unrolls (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Amonit Tua: an ancient giant ammonite with a huge ridged spiral shell and tentacles with a glowing eye"
+          },
+          {
+            "name": "hiu_gergaji_idle",
+            "frames": 10,
+            "action": "swimming in place, tail sweeping (1-10), loops",
+            "fps": 10,
+            "subject": "Hiu Gergaji Purba: a big prehistoric sawshark with a long toothed saw snout, grey-blue with scars"
+          },
+          {
+            "name": "hiu_gergaji_attack",
+            "frames": 10,
+            "action": "coils back (1-3), torpedoes forward slashing with the saw (4-8), turns (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Hiu Gergaji Purba: a big prehistoric sawshark with a long toothed saw snout, grey-blue with scars"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Cacing Pendidih: a giant armored red-orange worm with glowing magma segments rising from a smoking vent": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402654702_oqk17u3.png",
+          "Pemancing Abyss: a huge black-violet deep-sea anglerfish with needle teeth and a big glowing cyan lure": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402679969_hrpj49p.png",
+          "Moray Kembar: two twin giant spotted moray eels, one green one gold, coiled together": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402705240_53mam3m.png",
+          "Amonit Tua: an ancient giant ammonite with a huge ridged spiral shell and tentacles with a glowing eye": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402733771_egx0zok.png",
+          "Hiu Gergaji Purba: a big prehistoric sawshark with a long toothed saw snout, grey-blue with scars": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402762251_17uh5fm.png"
+        },
+        "assetId": "6b2230a010503e476904af16"
+      }
+    }
+  },
+  "ENEMIES_E": {
+    "src": "assets/images/enemies_e-transparent.webp",
+    "kind": "image",
+    "label": "Musuh Darat dan Langit II",
+    "recipe": {
+      "prompt": "Use case: enemy creature animation sheet for a side-view 2D evolution action game; enemies are angular and spiky with a glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible in every frame, same size per creature.\nAvoid: background, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "laba_laba_gua_move",
+            "frames": 10,
+            "action": "eight-legged scuttle (1-10), loops",
+            "fps": 12,
+            "subject": "Laba-laba Gua: a large dark-purple cave spider with eight glowing green eyes and hairy striped legs"
+          },
+          {
+            "name": "laba_laba_gua_attack",
+            "frames": 10,
+            "action": "rears up (1-3), shoots a sticky white web glob forward (4-7), settles (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Laba-laba Gua: a large dark-purple cave spider with eight glowing green eyes and hairy striped legs"
+          },
+          {
+            "name": "herbivora_zirah_move",
+            "frames": 10,
+            "action": "heavy four-legged walk (1-10), loops",
+            "fps": 10,
+            "subject": "Herbivora Berzirah: a stocky armored herbivore dinosaur with tan bony plates, a beak and a small spiked tail"
+          },
+          {
+            "name": "herbivora_zirah_attack",
+            "frames": 10,
+            "action": "stamps angrily (1-3), charges headbutting forward (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Herbivora Berzirah: a stocky armored herbivore dinosaur with tan bony plates, a beak and a small spiked tail"
+          },
+          {
+            "name": "ubur_awan_move",
+            "frames": 10,
+            "action": "pulsing float, bell contracting and expanding (1-10), loops",
+            "fps": 10,
+            "subject": "Ubur Awan: a fluffy white-lavender cloud jellyfish with puffy bell and wispy glowing tentacles"
+          },
+          {
+            "name": "ubur_awan_attack",
+            "frames": 10,
+            "action": "swells up glowing (1-4), bursts in a puff explosion of cloud and sparks (5-8), reforms (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Ubur Awan: a fluffy white-lavender cloud jellyfish with puffy bell and wispy glowing tentacles"
+          },
+          {
+            "name": "kumbang_petir_move",
+            "frames": 10,
+            "action": "hovering flight with fast wing beats (1-10), loops",
+            "fps": 14,
+            "subject": "Kumbang Petir: a flying metallic-blue beetle with yellow lightning patterns and buzzing wings"
+          },
+          {
+            "name": "kumbang_petir_attack",
+            "frames": 10,
+            "action": "charges crackling electricity (1-5), fires a yellow lightning beam forward (6-8), cools (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kumbang Petir: a flying metallic-blue beetle with yellow lightning patterns and buzzing wings"
+          },
+          {
+            "name": "kadal_angin_move",
+            "frames": 10,
+            "action": "gliding with flaps spread, body undulating on the wind (1-10), loops",
+            "fps": 12,
+            "subject": "Kadal Angin: a gliding lizard with wide green skin flaps between its legs and a long tail"
+          },
+          {
+            "name": "kadal_angin_attack",
+            "frames": 10,
+            "action": "folds flaps (1-3), swoops forward clawing (4-7), spreads flaps again (8-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Kadal Angin: a gliding lizard with wide green skin flaps between its legs and a long tail"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Laba-laba Gua: a large dark-purple cave spider with eight glowing green eyes and hairy striped legs": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402640986_jo8x7cg.png",
+          "Herbivora Berzirah: a stocky armored herbivore dinosaur with tan bony plates, a beak and a small spiked tail": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402669355_xkio1s6.png",
+          "Ubur Awan: a fluffy white-lavender cloud jellyfish with puffy bell and wispy glowing tentacles": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402691508_jlkh65v.png",
+          "Kumbang Petir: a flying metallic-blue beetle with yellow lightning patterns and buzzing wings": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402719917_p8b1ymn.png",
+          "Kadal Angin: a gliding lizard with wide green skin flaps between its legs and a long tail": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797402748258_1lsv31v.png"
+        },
+        "assetId": "6b22309b4ca450f7a234542d"
+      }
+    }
+  },
+  "MINIBOSS_C": {
+    "src": "assets/images/miniboss_c-transparent.webp",
+    "kind": "image",
+    "label": "Mini Boss Langit dan Anemora",
+    "recipe": {
+      "prompt": "Use case: boss animation sheet for a side-view 2D evolution action game; bosses are large, menacing and have a clearly glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size per creature.\nAvoid: background, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "kelabang_batu_idle",
+            "frames": 10,
+            "action": "segments ripple, legs wave, head sways (1-10), loops",
+            "fps": 8,
+            "subject": "Kelabang Batu: a giant centipede made of stone segments with glowing orange cracks and many legs"
+          },
+          {
+            "name": "kelabang_batu_attack",
+            "frames": 10,
+            "action": "rears up (1-3), slams head down forward with mandibles (4-7), recoils (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Kelabang Batu: a giant centipede made of stone segments with glowing orange cracks and many legs"
+          },
+          {
+            "name": "burung_teror_idle",
+            "frames": 10,
+            "action": "bobs head, shifts weight (1-10), loops",
+            "fps": 8,
+            "subject": "Burung Teror Kabut: a tall flightless terror bird with grey feathers, huge hooked beak and wisps of fog"
+          },
+          {
+            "name": "burung_teror_attack",
+            "frames": 10,
+            "action": "leaps (1-3), flying kick forward with taloned feet (4-7), lands (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Burung Teror Kabut: a tall flightless terror bird with grey feathers, huge hooked beak and wisps of fog"
+          },
+          {
+            "name": "ubur_langit_idle",
+            "frames": 10,
+            "action": "bell pulses, tentacles drift (1-10), loops",
+            "fps": 8,
+            "subject": "Ubur Langit Raksasa: a colossal glowing sky jellyfish with a dome of white-pink cloud and long electric tentacles"
+          },
+          {
+            "name": "ubur_langit_attack",
+            "frames": 10,
+            "action": "charges with sparks (1-4), lashes tentacles forward in a stinging barrage (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Ubur Langit Raksasa: a colossal glowing sky jellyfish with a dome of white-pink cloud and long electric tentacles"
+          },
+          {
+            "name": "elang_petir_idle",
+            "frames": 10,
+            "action": "wings flap in sync, sparks flicker (1-10), loops",
+            "fps": 10,
+            "subject": "Elang Petir Kembar: twin storm eagles, one blue one gold, with crackling lightning feathers, flying together"
+          },
+          {
+            "name": "elang_petir_attack",
+            "frames": 10,
+            "action": "rise up (1-3), dive forward talons out with a lightning bolt (4-8), recover (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Elang Petir Kembar: twin storm eagles, one blue one gold, with crackling lightning feathers, flying together"
+          },
+          {
+            "name": "anemora_idle",
+            "frames": 10,
+            "action": "tentacles wave hypnotically, core pulses (1-10), loops",
+            "fps": 8,
+            "subject": "Anemora, Ratu Kelp: a towering queen sea anemone fused with giant kelp, pink-violet tentacles crowned around a glowing golden mouth core, kelp fronds trailing"
+          },
+          {
+            "name": "anemora_attack",
+            "frames": 10,
+            "action": "gathers tentacles back (1-3), sweeps a wave of kelp tentacles forward (4-8), retracts (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Anemora, Ratu Kelp: a towering queen sea anemone fused with giant kelp, pink-violet tentacles crowned around a glowing golden mouth core, kelp fronds trailing"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Kelabang Batu: a giant centipede made of stone segments with glowing orange cracks and many legs": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403041400_jg6x7ml.png",
+          "Burung Teror Kabut: a tall flightless terror bird with grey feathers, huge hooked beak and wisps of fog": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403066658_et2794c.png",
+          "Ubur Langit Raksasa: a colossal glowing sky jellyfish with a dome of white-pink cloud and long electric tentacles": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403091905_f2uysks.png",
+          "Elang Petir Kembar: twin storm eagles, one blue one gold, with crackling lightning feathers, flying together": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403117184_u5vz9hv.png",
+          "Anemora, Ratu Kelp: a towering queen sea anemone fused with giant kelp, pink-violet tentacles crowned around a glowing golden mouth core, kelp fronds trailing": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403142444_flcripa.png"
+        },
+        "assetId": "6b22322291dd881dd88b3b83"
+      }
+    }
+  },
+  "MINIBOSS_B": {
+    "src": "assets/images/miniboss_b-transparent.webp",
+    "kind": "image",
+    "label": "Mini Boss Pesisir dan Darat",
+    "recipe": {
+      "prompt": "Use case: mini boss animation sheet for a side-view 2D evolution action game; mini bosses are large, menacing and have a clearly glowing weak spot.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size per creature.\nAvoid: background, text, extra creatures in a cell.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/a31ad7af-56ce-4bbe-b33b-ac1a7990118b.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "kepiting_pengintai_idle",
+            "frames": 10,
+            "action": "eye stalks swivel, claws click (1-10), loops",
+            "fps": 8,
+            "subject": "Kepiting Pengintai: a huge sand-colored ghost crab with tall periscope eye stalks and one giant claw"
+          },
+          {
+            "name": "kepiting_pengintai_attack",
+            "frames": 10,
+            "action": "raises giant claw (1-3), slams it forward crushing (4-7), recovers (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Kepiting Pengintai: a huge sand-colored ghost crab with tall periscope eye stalks and one giant claw"
+          },
+          {
+            "name": "buaya_akar_idle",
+            "frames": 10,
+            "action": "lurks low, breathing, tail sways (1-10), loops",
+            "fps": 8,
+            "subject": "Buaya Akar: a giant crocodile whose back is covered in mangrove roots and moss, glowing amber eyes"
+          },
+          {
+            "name": "buaya_akar_attack",
+            "frames": 10,
+            "action": "opens huge jaws (1-3), lunges forward in a death-roll snap (4-8), settles (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Buaya Akar: a giant crocodile whose back is covered in mangrove roots and moss, glowing amber eyes"
+          },
+          {
+            "name": "ratu_katak_idle",
+            "frames": 10,
+            "action": "throat pouch inflates and deflates (1-10), loops",
+            "fps": 8,
+            "subject": "Ratu Katak Bisa: an enormous toxic queen frog, purple with neon green spots and a crown-like crest"
+          },
+          {
+            "name": "ratu_katak_attack",
+            "frames": 10,
+            "action": "rears back (1-3), long tongue whips far forward (4-7), retracts (8-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Ratu Katak Bisa: an enormous toxic queen frog, purple with neon green spots and a crown-like crest"
+          },
+          {
+            "name": "capung_raja_idle",
+            "frames": 10,
+            "action": "hovering with blurred wing beats (1-10), loops",
+            "fps": 12,
+            "subject": "Capung Raja: a giant king dragonfly with iridescent teal body and four huge veined wings"
+          },
+          {
+            "name": "capung_raja_attack",
+            "frames": 10,
+            "action": "pulls up (1-3), dives forward in a zigzag strike, legs grasping (4-8), pulls away (9-10)",
+            "loop": false,
+            "fps": 14,
+            "subject": "Capung Raja: a giant king dragonfly with iridescent teal body and four huge veined wings"
+          },
+          {
+            "name": "tanduk_pemimpin_idle",
+            "frames": 10,
+            "action": "snorts, paws the ground, frill flushes (1-10), loops",
+            "fps": 8,
+            "subject": "Tanduk Pemimpin: a massive horned herd leader, a triceratops-like beast with a huge frill and three horns"
+          },
+          {
+            "name": "tanduk_pemimpin_attack",
+            "frames": 10,
+            "action": "lowers horns (1-3), charges forward horns first (4-8), skids (9-10)",
+            "loop": false,
+            "fps": 12,
+            "subject": "Tanduk Pemimpin: a massive horned herd leader, a triceratops-like beast with a huge frill and three horns"
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "Kepiting Pengintai: a huge sand-colored ghost crab with tall periscope eye stalks and one giant claw": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403027663_dthrjoe.png",
+          "Buaya Akar: a giant crocodile whose back is covered in mangrove roots and moss, glowing amber eyes": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403052976_bo71nj5.png",
+          "Ratu Katak Bisa: an enormous toxic queen frog, purple with neon green spots and a crown-like crest": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403081373_jqkadsv.png",
+          "Capung Raja: a giant king dragonfly with iridescent teal body and four huge veined wings": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403109888_mc0lld5.png",
+          "Tanduk Pemimpin: a massive horned herd leader, a triceratops-like beast with a huge frill and three horns": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403135136_kaq07zz.png"
+        },
+        "assetId": "6b22321e462c8f256e8f7f6a"
+      }
+    }
+  },
+  "BOSS_KOMET": {
+    "src": "assets/images/boss_komet-transparent.webp",
+    "kind": "image",
+    "label": "Sang Komet Hidup",
+    "recipe": {
+      "prompt": "Use case: secret final boss animation sheet for a side-view 2D evolution action game.\nSubject: Sang Komet Hidup — a living red comet creature: a massive molten rock body with a burning crimson core eye, jagged obsidian horns and a long flaming tail of magenta and red fire.\nStyle: hand-painted cartoon creature art, bold dark outlines, chunky angular shapes, cel shading, saturated colours, matching the style image.\nComposition: side view, facing left, whole body visible and filling the cell, same size every frame.\nAvoid: background, text.",
+      "refs": [
+        "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/Projects/6b1278fe957ebb9d8dd3a789/ai/uploads/5fd4f236-c386-42fa-9b60-94dfda3d6c47.jpg"
+      ],
+      "playabl": {
+        "tool": "image_gen",
+        "kind": "sprite_sheet",
+        "animations": [
+          {
+            "name": "komet_idle",
+            "frames": 10,
+            "action": "hovers, flaming tail flickers, core eye pulses (1-10), loops",
+            "fps": 8
+          },
+          {
+            "name": "komet_attack",
+            "frames": 10,
+            "action": "draws back blazing brighter (1-4), hurls a burst of comet shards forward (5-8), settles (9-10)",
+            "loop": false,
+            "fps": 12
+          }
+        ],
+        "facing": "left",
+        "removeBackground": true,
+        "gif": true,
+        "stills": {
+          "": "https://cdn.playabl.ai/UserProjects/6a9e66f753f9b65c6e24ebcc/assets/transient/af_1797403377815_ypc7pw2.png"
+        },
+        "assetId": "6b22330b462c8f256e8f84ec"
+      }
+    }
+  },
+  "STORY_FOSSIL": {
+    "src": "assets/images/story_fossil-transparent.webp",
+    "kind": "image",
+    "label": "Story Fossil"
+  },
+  "VENT_HAZARD": {
+    "src": "assets/images/vent_hazard-transparent.webp",
+    "kind": "image",
+    "label": "Vent Hazard"
+  },
+  "ZETRA_E2": {
+    "src": "assets/images/zetra_e2-swim-transparent.webp",
+    "kind": "image",
+    "label": "Zetra Era Laut Swim"
+  },
+  "SPORE_HAZARD": {
+    "src": "assets/images/spore_hazard-transparent.webp",
+    "kind": "image",
+    "label": "Pelepas Spora"
+  },
+  "STORM_HAZARD": {
+    "src": "assets/images/storm_hazard-transparent.webp",
+    "kind": "image",
+    "label": "Batu Sambaran"
+  },
+  "TIDE_HAZARD": {
+    "src": "assets/images/tide_hazard-transparent.webp",
+    "kind": "image",
+    "label": "Ombak Pasang"
+  },
+  "ROCKFALL_HAZARD": {
+    "src": "assets/images/rockfall_hazard-transparent.webp",
+    "kind": "image",
+    "label": "Batu Jatuh Kawah"
+  },
+  "ZETRA_E2_ATTACK": {
+    "src": "assets/images/zetra-e2-attack-transparent.webp",
+    "kind": "image",
+    "label": "Zetra Sengat Listrik"
+  },
+  "TOX_E3": {
+    "src": "assets/images/tox-e3-transparent.webp",
+    "kind": "image",
+    "label": "Tox Era Pesisir"
+  },
+  "PYRA_E4": {
+    "src": "assets/images/pyra-e4-transparent.webp",
+    "kind": "image",
+    "label": "Pyra Era Darat"
+  },
+  "SKIV_E3": {
+    "src": "assets/images/skiv-e3-transparent.webp",
+    "kind": "image",
+    "label": "Skiv Era Pesisir"
+  },
+  "AERIS_E3": {
+    "src": "assets/images/aeris-e3-transparent.webp",
+    "kind": "image",
+    "label": "Aeris Era Pesisir"
+  },
+  "KRAGA_E2": {
+    "src": "assets/images/kraga-e2-transparent.webp",
+    "kind": "image",
+    "label": "Kraga Era Laut"
+  },
+  "MYCO_E4": {
+    "src": "assets/images/myco-e4-transparent.webp",
+    "kind": "image",
+    "label": "Myco Era Darat"
+  },
+  "GRUMA_E4": {
+    "src": "assets/images/gruma-e4-transparent.webp",
+    "kind": "image",
+    "label": "Gruma Era Darat"
+  },
+  "NOX_E5": {
+    "src": "assets/images/nox-e5-transparent.webp",
+    "kind": "image",
+    "label": "Nox Era Langit"
+  },
+  "FERRO_E4": {
+    "src": "assets/images/ferro-e4-transparent.webp",
+    "kind": "image",
+    "label": "Ferro Era Darat"
+  },
+  "PRIMA_E1": {
+    "src": "assets/images/prima-e1-transparent.webp",
+    "kind": "image",
+    "label": "Prima Era Sel"
+  },
+  "VESTA_E1": {
+    "src": "assets/images/vesta-e1-transparent.webp",
+    "kind": "image",
+    "label": "Vesta Era Sel"
+  },
+  "VESTA_E2": {
+    "src": "assets/images/vesta-e2-transparent.webp",
+    "kind": "image",
+    "label": "Vesta Era Laut"
+  },
+  "VESTA_E3": {
+    "src": "assets/images/vesta-e3-transparent.webp",
+    "kind": "image",
+    "label": "Vesta Era Pesisir"
+  },
+  "VESTA_E4": {
+    "src": "assets/images/vesta-e4-transparent.webp",
+    "kind": "image",
+    "label": "Vesta Era Darat"
+  },
+  "BOSSES_EXP_B": {
+    "src": "assets/images/bosses-exp-b-transparent.webp",
+    "kind": "image",
+    "label": "Boss Babak 2 B"
+  },
+  "VESTA_E5": {
+    "src": "assets/images/vesta-e5-transparent.webp",
+    "kind": "image",
+    "label": "Vesta Era Langit"
+  },
+  "EON_E1": {
+    "src": "assets/images/eon-e1-transparent.webp",
+    "kind": "image",
+    "label": "Eon Era Sel"
+  },
+  "BOSSES_EXP_A": {
+    "src": "assets/images/bosses-exp-a-transparent.webp",
+    "kind": "image",
+    "label": "Boss Babak 2 A"
+  },
+  "EON_E2": {
+    "src": "assets/images/eon-e2-transparent.webp",
+    "kind": "image",
+    "label": "Eon Era Laut"
+  },
+  "EON_E3": {
+    "src": "assets/images/eon-e3-transparent.webp",
+    "kind": "image",
+    "label": "Eon Era Pesisir"
+  },
+  "EON_E4": {
+    "src": "assets/images/eon-e4-transparent.webp",
+    "kind": "image",
+    "label": "Eon Era Darat"
+  },
+  "EON_E5": {
+    "src": "assets/images/eon-e5-transparent.webp",
+    "kind": "image",
+    "label": "Eon Era Langit"
+  }
+}
