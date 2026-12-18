@@ -9,6 +9,8 @@ import 'package:selkedarat/game/world.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  // No audio plugin under flutter test; the sound hooks stay silent.
+  GameAudio.enabled = false;
 
   late World world;
   late GameState state;

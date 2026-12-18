@@ -139,6 +139,7 @@ class OutlinedText extends StatelessWidget {
 
 /// Plays the tap sound, then runs [onTap] (the JS btn() helper).
 VoidCallback tapped(GameController g, VoidCallback onTap) => () {
+  g.audio.unlock();
   g.audio.play('tap');
   onTap();
 };

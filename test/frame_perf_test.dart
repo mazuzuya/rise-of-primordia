@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:selkedarat/game/audio.dart';
 import 'package:selkedarat/game/data.dart';
 import 'package:selkedarat/game/game.dart';
 import 'package:selkedarat/game/progress.dart';
@@ -36,6 +37,8 @@ void step(GameController g, [int frames = 1]) {
 }
 
 void main() {
+  // No audio plugin under flutter test; the sound hooks stay silent.
+  GameAudio.enabled = false;
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() => SharedPreferences.setMockInitialValues({}));
 

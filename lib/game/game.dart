@@ -1,6 +1,7 @@
 // Composition root: owns the run state and wires world (simulation),
 // renderer (canvas), ui (widgets: screens/HUD), input and audio together.
 // Named actions here are what the UI and update call.
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/services.dart';
@@ -134,12 +135,14 @@ class GameController extends ChangeNotifier {
     sheets.load(a.ground);
 
     audio.setMuted(tweaks.flag('muted'));
+    audio.setMusic('title');
     HardwareKeyboard.instance.addHandler(_onKey);
   }
 
   @override
   void dispose() {
     HardwareKeyboard.instance.removeHandler(_onKey);
+    unawaited(audio.dispose());
     frame.dispose();
     super.dispose();
   }

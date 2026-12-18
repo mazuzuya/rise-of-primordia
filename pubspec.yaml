@@ -13,6 +13,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   # Save game (progress, DNA, parts) between sessions.
   shared_preferences: ^2.3.2
+  audioplayers: ^6.7.1
 
 dev_dependencies:
   flutter_test:
@@ -28,6 +29,11 @@ flutter:
     # assets.json = key -> image path, sheets.json = frame/cell rects,
     # tweaks.json = tuning values (speed, damage, boss HP, DNA drop, shake).
     - assets/json/
+    # Sound effects (one mp3 per hook name) and the 5 gameplay BGM tracks.
+    # Flutter bundles only files directly inside a listed folder, so both
+    # subfolders are listed explicitly.
+    - assets/audio/sfx/
+    - assets/audio/bgm/
 
   fonts:
     # Display face: chunky, matches the bold-outlined painted art.
